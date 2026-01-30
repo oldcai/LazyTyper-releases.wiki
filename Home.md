@@ -1,1 +1,1 @@
-Welcome to the LazyTyper-releases wiki!
+[LazyTyper X11 Debian 13.2 KDE FAQ](https://github.com/oldcai/LazyTyper-releases/wiki/LazyTyper-X11-Debian-13.2-KDE-FAQ)
