@@ -43,3 +43,5 @@
 根本原因： 1. 缺少物理依赖 xdotool 导致模拟按键失败。 2. 程序默认发送 Ctrl+V，但在大多数 Linux 终端（KDE Konsole 等）中，粘贴快捷键通常为 Ctrl+Shift+V。
 
 解决方案： 安装 xdotool 和 xclip 后解决。
+
+Contributor: 炳金
