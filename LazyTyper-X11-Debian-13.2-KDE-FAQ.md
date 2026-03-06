@@ -1,47 +1,78 @@
-操作系统: Debian 13.2
+# LazyTyper on X11 Debian 13.2 KDE - FAQ
 
-内核版本: 6.12.57+deb13-amd64
+This page documents known issues and solutions when running LazyTyper on Debian 13.2 with KDE Plasma desktop under X11.
 
-显示协议: X11
+## System Environment
 
-桌面环境: KDE Plasma
+| Item | Value |
+|------|-------|
+| Distro | Debian 13.2 |
+| Kernel | `6.12.57+deb13-amd64` |
+| Display Protocol | X11 |
+| Desktop | KDE Plasma |
+| Audio Backend | PulseAudio (PipeWire 1.4.2) |
+| GPU | NVIDIA GeForce RTX 4070 |
 
-音频后端: PulseAudio (PipeWire 1.4.2 )
+---
 
-显卡型号: NVIDIA GeForce RTX 4070
+## Issue 1: GPU Rendering Conflict (White Screen)
 
-问题反馈
+**Symptom**: After launch, the app window shows a blank white screen and cannot be interacted with.
 
-1\. GPU 渲染冲突
+**Log**: `GBM-DRV error: nv_common_gbm_create_device failed`
 
-问题描述： 程序启动后界面为纯白色，无法交互。
+**Cause**: WebKit's rendering layer conflicts with NVIDIA driver's GBM buffer allocation.
 
-日志特征： GBM-DRV error: nv\_common\_gbm\_create\_device failed。
+**Solution**: Launch LazyTyper with the following environment variable:
 
-原因分析： WebKit 渲染层与 NVIDIA 驱动的 GBM 缓冲区分配冲突。
+```bash
+export WEBKIT_DISABLE_COMPOSITING_MODE=1
+```
 
-当前解决方案： 必须使用环境变量启动：export WEBKIT\_DISABLE\_COMPOSITING\_MODE=1。
+You can add this to your shell profile (`~/.bashrc` / `~/.zshrc`) or create a wrapper script to make it permanent.
 
-2\. 音频引擎崩溃
+---
 
-问题描述： 录音时程序崩溃并转储核心。
+## Issue 2: Audio Engine Crash During Recording
 
-日志特征： Sample format 'f32' is not supported by hardware 紧接着触发 there is no reactor running。
+**Symptom**: The app crashes with a core dump when recording starts.
 
-技术细节： 程序在 ALSA 物理层尝试硬请求 f32 格式，被物理声卡 (ALC897) 拒绝。随后在 cpal\_alsa\_in 非异步线程中处理错误引发 Panic。
+**Log**:
+```
+Sample format 'f32' is not supported by hardware
+→ followed by: there is no reactor running
+```
 
-配置文件干扰： ~/.local/share/com.lazytyper.desktop/device\_priorities.json 若将物理声卡设为首选，会导致启动即陷入初始化死循环。
+**Cause**: LazyTyper requests `f32` audio format at the ALSA physical layer, which is rejected by the hardware sound card (ALC897). The error handling then triggers a panic in the `cpal_alsa_in` non-async thread.
 
-解决方案： 必须手动修改 JSON 将 pulseaudio\_sound\_server 优先级置顶，并安装 libasound2-plugins。
+**Additional Issue**: If `~/.local/share/com.lazytyper.desktop/device_priorities.json` sets the physical sound card as preferred, LazyTyper enters an initialization loop on startup.
 
-3\. 终端自动上屏失效
+**Solution**:
 
-问题描述： 语音识别成功（日志显示文字内容正确），但在终端窗口无法自动打字/粘贴。
+1. Install ALSA plugins for format conversion:
+   ```bash
+   sudo apt install libasound2-plugins
+   ```
+2. Edit `~/.local/share/com.lazytyper.desktop/device_priorities.json` and set `pulseaudio_sound_server` to the highest priority
 
-日志特征： \[LinuxTerminal\] xdotool not available。
+---
 
-根本原因： 1. 缺少物理依赖 xdotool 导致模拟按键失败。 2. 程序默认发送 Ctrl+V，但在大多数 Linux 终端（KDE Konsole 等）中，粘贴快捷键通常为 Ctrl+Shift+V。
+## Issue 3: Text Injection Not Working in Terminal
 
-解决方案： 安装 xdotool 和 xclip 后解决。
+**Symptom**: Speech recognition succeeds (correct text appears in logs), but text is not typed/pasted into terminal windows.
 
-Contributor: 炳金
+**Log**: `[LinuxTerminal] xdotool not available`
+
+**Cause**:
+1. Missing `xdotool` dependency - simulated keystrokes fail without it
+2. LazyTyper sends `Ctrl+V` to paste, but most Linux terminals (KDE Konsole, etc.) use `Ctrl+Shift+V` instead
+
+**Solution**:
+
+```bash
+sudo apt install xdotool xclip
+```
+
+---
+
+*Contributor: 炳金*
