@@ -110,3 +110,7 @@ If you encounter similar hotkey issues on Linux Wayland, check these three thing
   ```bash
   gsettings list-recursively | grep keybinding
   ```
+
+---
+
+*Contributor: VAN*
