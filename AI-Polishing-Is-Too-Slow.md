@@ -1,5 +1,7 @@
 # AI polishing is too slow / How to disable thinking mode
 
+中文版本：<https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Is-Too-Slow-ZH>
+
 If AI polishing feels very slow, the most common reason is that the selected model is running in **thinking / reasoning** mode.
 
 ## What to do
@@ -21,16 +23,3 @@ That is often fine for complex problem solving, but it is usually a bad fit for 
   - provider
   - model name
   - app version
-
-## 中文说明
-
-如果 **AI 润色很慢**，最常见的原因是当前模型开启了 **思考 / Reasoning** 模式。
-
-处理方法：
-- 打开 **AI 润色** 设置
-- 把当前模型的 **思考 / Reasoning** 开关关掉
-
-说明：
-- 对支持的提供商 / 模型，LazyTyper 会走对应的非思考模式，所以通常会明显更快。
-- 有些模型本身就是 **强制思考**，这种情况下开关可能会锁住，不能关闭。
-- 如果你已经关闭了开关，但某个具体 provider / model 还是明显在走思考模式，请提 issue，并附上 provider、模型名、版本号。
