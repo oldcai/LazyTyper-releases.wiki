@@ -8,6 +8,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [AI polishing is too slow / How to disable thinking mode](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Is-Too-Slow)
 - [Why does AI polishing keep adding line breaks?](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-AI-Polishing-Add-Line-Breaks)
 - [Text behaves strangely in WeChat / Why newer versions use clipboard mode](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues)
+- [Why does Windows security / antivirus flag LazyTyper?](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper)
 
 ## FAQ（中文）
 
@@ -15,6 +16,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [AI 润色太慢 / 怎么关闭思考模式](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Is-Too-Slow-ZH)
 - [为什么 AI 润色后总是自动换行？](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-AI-Polishing-Add-Line-Breaks-ZH)
 - [微信输入框里文字异常 / 为什么新版本改用剪贴板模式](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues-ZH)
+- [为什么 Windows 安全软件会把 LazyTyper 当成病毒？](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper-ZH)
 
 ## Linux Troubleshooting
 
