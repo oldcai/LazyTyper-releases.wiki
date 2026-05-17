@@ -24,3 +24,6 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 
 - [Hotkey Not Working on Linux Wayland](https://github.com/oldcai/LazyTyper-releases/wiki/Hotkey-Not-Working-on-Linux-Wayland) - Zorin OS 18 / GNOME / Wayland
 - [LazyTyper X11 Debian 13.2 KDE FAQ](https://github.com/oldcai/LazyTyper-releases/wiki/LazyTyper-X11-Debian-13.2-KDE-FAQ) - Debian 13.2 / KDE / X11 / NVIDIA
+
+- [Why does the first recognition look wrong, but re-recognition fixes it?](AI-Polishing-Can-Change-Recognition-Results)
+- [为什么第一次识别错，重新识别后又变对？](AI-Polishing-Can-Change-Recognition-Results-ZH)
