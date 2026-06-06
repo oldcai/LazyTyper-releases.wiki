@@ -1,5 +1,7 @@
 # Remove Punctuation by Replacing with Spaces
 
+中文：[用空格替换 / 去掉标点符号](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation-ZH)
+
 Sometimes you want the output to contain no punctuation marks (commas, periods, etc.).  The built‑in **Smart Punctuation** toggle only *enables* or *disables* automatic punctuation; it does not offer a way to strip punctuation out completely.  You can accomplish this with the **Text Replacement** feature in the Styles panel.
 
 ## How to set it up
