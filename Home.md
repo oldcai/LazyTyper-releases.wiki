@@ -10,6 +10,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Can each Style use a different model?](https://github.com/oldcai/LazyTyper-releases/wiki/Per-Style-Model-Config)
 - [Text behaves strangely in WeChat / Why newer versions use clipboard mode](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues)
 - [Why does Windows security / antivirus flag LazyTyper?](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper)
+- [Windows startup error 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142)
 - [Remove punctuation by replacing with spaces](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation)
 
 ## FAQ（中文）
@@ -20,6 +21,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [每个风格可以单独设置不同的模型吗？](https://github.com/oldcai/LazyTyper-releases/wiki/Per-Style-Model-Config-ZH)
 - [微信输入框里文字异常 / 为什么新版本改用剪贴板模式](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues-ZH)
 - [为什么 Windows 安全软件会把 LazyTyper 当成病毒？](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper-ZH)
+- [Windows 启动报错 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142-ZH)
 - [用空格替换 / 去掉标点符号](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation-ZH)
 
 ## Linux Troubleshooting
