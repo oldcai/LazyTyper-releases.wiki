@@ -63,6 +63,8 @@ The cause:
 
 ```bash
 sudo usermod -aG input $USER
+# Arch / Manjaro users can also use:
+# sudo gpasswd -a "$USER" input
 ```
 
 ### Step 2: Log out and log back in (or reboot)

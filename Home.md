@@ -12,6 +12,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Why does Windows security / antivirus flag LazyTyper?](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper)
 - [Windows startup error 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142)
 - [Remove punctuation by replacing with spaces](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation)
+- [Change local model storage path](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path)
 
 ## FAQ（中文）
 
@@ -23,6 +24,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [为什么 Windows 安全软件会把 LazyTyper 当成病毒？](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper-ZH)
 - [Windows 启动报错 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142-ZH)
 - [用空格替换 / 去掉标点符号](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation-ZH)
+- [修改本地模型存储路径](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path-ZH)
 
 ## Linux Troubleshooting
 
