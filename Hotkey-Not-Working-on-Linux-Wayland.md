@@ -23,9 +23,11 @@ This page documents a known issue where LazyTyper's global hotkey fails to trigg
 | Input Device Perms | `/dev/input/event*` owned by `root:input`, mode `660` |
 | LazyTyper Version | 1.8.7 |
 
+A later solved report confirmed the same `/dev/input` permission family on **Manjaro/Arch Linux + KDE Plasma + Wayland** with LazyTyper 1.8.7. In that case the app started normally, but global hotkeys silently did nothing until the user joined the `input` group and restarted the login session. Source: [LazyTyper-releases#191](https://github.com/oldcai/LazyTyper-releases/issues/191).
+
 ## Root Cause
 
-Two issues combined to cause the failure:
+Two common issues can cause the failure:
 
 ### 1. `Alt+Win` (Option+Command) incompatible with Wayland + GNOME
 
@@ -57,24 +59,13 @@ The cause:
 
 ## Solution
 
-### Step 1: Change the hotkey
-
-Avoid `Win/Super`-based hotkeys on Wayland. Use a combination like `Ctrl+Alt+Space` instead.
-
-In LazyTyper settings, change the recording shortcut to `Ctrl+Alt+Space` (Toggle mode).
-
-The config file is located at:
-```
-~/.local/share/com.lazytyper.desktop/shortcuts.json
-```
-
-### Step 2: Ensure `input` group membership
+### Step 1: Ensure `input` group membership
 
 ```bash
 sudo usermod -aG input $USER
 ```
 
-### Step 3: Log out and log back in (or reboot)
+### Step 2: Log out and log back in (or reboot)
 
 This is **critical**. Group changes from `usermod -aG` only take effect in **new login sessions**. Simply restarting LazyTyper in the same session is not enough.
 
@@ -84,7 +75,7 @@ groups
 # Should include "input" in the output
 ```
 
-### Step 4: Restart LazyTyper
+### Step 3: Restart LazyTyper
 
 After logging back in, launch LazyTyper. The hotkey should now work correctly.
 
@@ -104,8 +95,9 @@ If you encounter similar hotkey issues on Linux Wayland, check these three thing
 
 ## Recommendations
 
-- On Wayland, avoid `Win/Super` as a global hotkey modifier - it is unreliable due to desktop environment interception
-- After any `usermod -aG` change, always log out and log back in before testing
+- On Wayland, avoid `Win/Super` as a global hotkey modifier - it is unreliable due to desktop environment interception.
+- On KDE Plasma / Manjaro / Arch-like systems, if LazyTyper starts but hotkeys silently do nothing, first check whether logs contain `evdev: no keyboard devices found` or whether the user is missing the `input` group.
+- After any `usermod -aG` change, always log out and log back in before testing.
 - GNOME may also reserve `Alt+Space` for the window menu (`org.gnome.desktop.wm.keybindings activate-window-menu`), so check for conflicts with:
   ```bash
   gsettings list-recursively | grep keybinding
