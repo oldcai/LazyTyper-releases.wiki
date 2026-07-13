@@ -13,6 +13,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Windows startup error 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142)
 - [Remove punctuation by replacing with spaces](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation)
 - [Change local model storage path](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path)
+- [Privacy opt-out still sends analytics requests](https://github.com/oldcai/LazyTyper-releases/wiki/Privacy-Opt-Out-Still-Sends-Analytics-Requests)
 
 ## FAQ（中文）
 
@@ -25,6 +26,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Windows 启动报错 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142-ZH)
 - [用空格替换 / 去掉标点符号](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation-ZH)
 - [修改本地模型存储路径](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path-ZH)
+- [关闭隐私/统计后仍有分析请求](https://github.com/oldcai/LazyTyper-releases/wiki/Privacy-Opt-Out-Still-Sends-Analytics-Requests-ZH)
 
 ## Linux Troubleshooting
 
