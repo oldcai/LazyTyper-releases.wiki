@@ -15,6 +15,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Remove punctuation by replacing with spaces](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation)
 - [Change local model storage path](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path)
 - [Privacy opt-out still sends analytics requests](https://github.com/oldcai/LazyTyper-releases/wiki/Privacy-Opt-Out-Still-Sends-Analytics-Requests)
+- [Volcengine / Doubao ASR says API credentials are invalid](https://github.com/oldcai/LazyTyper-releases/wiki/Volcengine-Doubao-ASR-Invalid-Credentials)
 
 ## FAQ（中文）
 
@@ -29,6 +30,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [用空格替换 / 去掉标点符号](https://github.com/oldcai/LazyTyper-releases/wiki/Remove-Punctuation-ZH)
 - [修改本地模型存储路径](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path-ZH)
 - [关闭隐私/统计后仍有分析请求](https://github.com/oldcai/LazyTyper-releases/wiki/Privacy-Opt-Out-Still-Sends-Analytics-Requests-ZH)
+- [火山引擎 / 豆包语音识别提示 API credentials 无效](https://github.com/oldcai/LazyTyper-releases/wiki/Volcengine-Doubao-ASR-Invalid-Credentials-ZH)
 
 ## Linux Troubleshooting
 
