@@ -16,4 +16,6 @@
 
 ## 相关说明
 
+如果“润色后”直接回答了原文里的问题，而不是整理文字，可以看：[AI 润色直接回答了原文，而不是整理文本](AI-Polishing-Answers-the-Transcript-ZH)
+
 如果问题是“润色后自动换行太多”，可以看：[为什么 AI 润色会加入换行？](Why-Does-AI-Polishing-Add-Line-Breaks-ZH)

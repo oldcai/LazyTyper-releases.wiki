@@ -6,6 +6,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 
 - [Where is the minimum length threshold for AI polishing?](https://github.com/oldcai/LazyTyper-releases/wiki/Where-Is-The-Minimum-Length-Threshold-For-AI-Polishing)
 - [AI polishing is too slow / How to disable thinking mode](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Is-Too-Slow)
+- [AI polishing answers the transcript instead of cleaning it](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Answers-the-Transcript)
 - [Why does AI polishing keep adding line breaks?](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-AI-Polishing-Add-Line-Breaks)
 - [AI polishing output contains � / ��� replacement characters](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Replacement-Characters)
 - [Can each Style use a different model?](https://github.com/oldcai/LazyTyper-releases/wiki/Per-Style-Model-Config)
@@ -21,6 +22,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 
 - [“超过多少字符才激活润色” 的配置在哪里？](https://github.com/oldcai/LazyTyper-releases/wiki/Where-Is-The-Minimum-Length-Threshold-For-AI-Polishing-ZH)
 - [AI 润色太慢 / 怎么关闭思考模式](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Is-Too-Slow-ZH)
+- [AI 润色直接回答了原文，而不是整理文本](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Answers-the-Transcript-ZH)
 - [为什么 AI 润色后总是自动换行？](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-AI-Polishing-Add-Line-Breaks-ZH)
 - [AI 润色结果出现 � / ��� 异常字符](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Replacement-Characters-ZH)
 - [每个风格可以单独设置不同的模型吗？](https://github.com/oldcai/LazyTyper-releases/wiki/Per-Style-Model-Config-ZH)

@@ -16,4 +16,6 @@ The first result may still pass through **AI polishing / style processing / text
 
 ## Related
 
+If the polished result **answers a question in the transcript** instead of cleaning the text, see: [AI polishing answers the transcript instead of cleaning it](AI-Polishing-Answers-the-Transcript)
+
 If your main issue is that polishing adds too many line breaks, see: [Why does AI polishing add line breaks?](Why-Does-AI-Polishing-Add-Line-Breaks)
