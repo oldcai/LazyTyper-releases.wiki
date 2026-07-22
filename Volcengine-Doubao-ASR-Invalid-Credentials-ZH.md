@@ -23,6 +23,16 @@ LazyTyper 的 **火山引擎（豆包语音）** 听写模型在“测试并保�
 
 只有豆包模型权限、旧版控制台应用或已填写凭据，并不一定代表当前项目下所需的语音识别资源已经开通。
 
+## 新旧控制台凭据不要混用
+
+豆包语音新版控制台已明确区分两套接入方式：**新版 API 使用 API Key，旧版接口使用 APP ID（及对应的 Access Token）**。如果旧 APP ID / Access Token 已过期或返回“无权限”：
+
+- 不要把新版 API Key 直接填进旧版 APP ID / Access Token 字段；
+- 先确认 LazyTyper 当前 provider 配置页要求哪一种凭据；
+- 如果 LazyTyper 只提供旧版凭据字段，而你的账户已经迁移到新版 API Key 接入，请在 issue 中提供系统、LazyTyper 版本、provider/model 和打码后的报错。这可能需要新版接口适配，而不是重复申请旧凭据。
+
+参见[豆包流式语音识别 WebSocket 文档](https://docs.volcengine.com/docs/6561/1354869?lang=zh)。
+
 ## 仍然失败时
 
 请在 GitHub issue 里补充：
@@ -36,3 +46,4 @@ LazyTyper 的 **火山引擎（豆包语音）** 听写模型在“测试并保�
 ## 来源
 
 - [LazyTyper-releases issue #57](https://github.com/oldcai/LazyTyper-releases/issues/57)
+- [LazyTyper-releases issue #203](https://github.com/oldcai/LazyTyper-releases/issues/203) — Windows 10 / LazyTyper 1.8.9；旧 APP ID + Access Token 过期后返回无权限，控制台截图提示新版 API 使用 API Key。

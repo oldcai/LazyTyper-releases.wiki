@@ -23,6 +23,16 @@ This can happen even when an application exists in the Volcengine console and cr
 
 Having access to a Doubao model or an old console application does not necessarily mean the required ASR resource is active for the current project.
 
+## Do not mix the new and legacy credential paths
+
+The current Doubao Speech console explicitly distinguishes two access paths: **the new API uses an API Key, while the legacy API uses an APP ID (and its corresponding Access Token)**. If the old APP ID / Access Token has expired or returns a permission error:
+
+- do not paste the new API Key into legacy APP ID / Access Token fields;
+- first check which credential type the current LazyTyper provider screen expects;
+- if LazyTyper only offers legacy credential fields while your account has moved to the new API-key path, report the OS, exact LazyTyper version, provider/model, and redacted error. This may require support for the current API path rather than another legacy credential application.
+
+See the [Doubao Streaming ASR WebSocket documentation](https://docs.volcengine.com/docs/6561/1354869?lang=zh).
+
 ## If it still fails
 
 Reply to the GitHub issue with:
@@ -36,3 +46,4 @@ Do not post unredacted keys or tokens.
 ## Source
 
 - [LazyTyper-releases issue #57](https://github.com/oldcai/LazyTyper-releases/issues/57)
+- [LazyTyper-releases issue #203](https://github.com/oldcai/LazyTyper-releases/issues/203) — Windows 10 / LazyTyper 1.8.9; the expired legacy APP ID + Access Token returned a permission error, while the current console screenshot directs new API access to API Keys.
