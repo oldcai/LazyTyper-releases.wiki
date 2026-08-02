@@ -33,6 +33,18 @@ The current Doubao Speech console explicitly distinguishes two access paths: **t
 
 See the [Doubao Streaming ASR WebSocket documentation](https://docs.volcengine.com/docs/6561/1354869?lang=zh).
 
+## Current API Key / Agent Plan support
+
+The public Windows release [`v1.9.0-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.5-windows) explicitly adds Volcengine's current **API Key** and **Agent Plan** authentication methods.
+
+If you are on Windows 10/11 with LazyTyper `1.8.9` or older and your legacy APP ID / Access Token has expired:
+
+1. Upgrade to that Windows release or a newer one.
+2. In the Volcengine provider settings, choose the current API Key / Agent Plan path that matches your account.
+3. Do not reuse expired legacy APP ID / Access Token credentials or paste an API Key into legacy fields.
+
+This shipped-status statement is limited to the verified Windows asset. For other platforms, check the matching platform's public release notes and installer assets before assuming coverage.
+
 ## If it still fails
 
 Reply to the GitHub issue with:

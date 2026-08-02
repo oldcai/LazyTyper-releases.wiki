@@ -33,6 +33,18 @@ LazyTyper 的 **火山引擎（豆包语音）** 听写模型在“测试并保�
 
 参见[豆包流式语音识别 WebSocket 文档](https://docs.volcengine.com/docs/6561/1354869?lang=zh)。
 
+## 新版 API Key / Agent Plan 支持
+
+Windows 公共版 [`v1.9.0-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.5-windows) 已明确加入火山引擎新版 **API Key** 和 **Agent Plan** 认证方式。
+
+如果你在 Windows 10/11 上仍使用 LazyTyper `1.8.9` 或更早版本，并且旧 APP ID / Access Token 已过期：
+
+1. 先升级到上述 Windows 版本或更新版本；
+2. 在火山引擎 provider 设置中选择与账户一致的新版 API Key / Agent Plan 路径；
+3. 不要继续复用已过期的旧版 APP ID / Access Token，也不要把 API Key 填入旧版字段。
+
+这里的已发布结论只针对已核实的 Windows 资产；其他平台仍应以对应平台的公开 release 说明和安装资产为准。
+
 ## 仍然失败时
 
 请在 GitHub issue 里补充：
