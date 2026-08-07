@@ -35,13 +35,27 @@ LazyTyper 的 **火山引擎（豆包语音）** 听写模型在“测试并保�
 
 ## 新版 API Key / Agent Plan 支持
 
-Windows 公共版 [`v1.9.0-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.5-windows) 已明确加入火山引擎新版 **API Key** 和 **Agent Plan** 认证方式。
+Windows 公共版 [`v1.9.0-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.5-windows) 首次明确加入火山引擎新版 **API Key** 和 **Agent Plan** 认证方式。
 
 如果你在 Windows 10/11 上仍使用 LazyTyper `1.8.9` 或更早版本，并且旧 APP ID / Access Token 已过期：
 
-1. 先升级到上述 Windows 版本或更新版本；
+1. 先升级到最新 Windows 版本；
 2. 在火山引擎 provider 设置中选择与账户一致的新版 API Key / Agent Plan 路径；
 3. 不要继续复用已过期的旧版 APP ID / Access Token，也不要把 API Key 填入旧版字段。
+
+## 能转录，但“测试并选中”仍报 `resourceId ... is not allowed`
+
+Windows `v1.9.0-nightly.5` 曾出现一个更窄的问题：**流式识别 2.0 实际可以转录，但“测试并选中”仍报 `resourceId volc.seedasr.auc is not allowed`，而且新 API Key 看起来无法保存。**
+
+这个组合并不一定表示服务未开通。旧测试流程错误地用 HTTP 录音文件 / batch 权限测试流式模型；测试失败后又阻止保存，因此同时产生“能用、测试失败、Key 保存不了”三个现象。
+
+Windows 公共版 [`v1.9.0-nightly.7-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.7-windows) 已发布对应修复后的安装包。升级后请重新测试：
+
+1. 选择 **流式识别 2.0**；
+2. 点击 **测试并选中**；
+3. 再尝试更换并保存打码后的 API Key。
+
+如果仍出现同一错误，请补充准确版本和完整报错；不要公开未打码的 Key。
 
 这里的已发布结论只针对已核实的 Windows 资产；其他平台仍应以对应平台的公开 release 说明和安装资产为准。
 
@@ -59,3 +73,4 @@ Windows 公共版 [`v1.9.0-nightly.5-windows`](https://github.com/oldcai/LazyTyp
 
 - [LazyTyper-releases issue #57](https://github.com/oldcai/LazyTyper-releases/issues/57)
 - [LazyTyper-releases issue #203](https://github.com/oldcai/LazyTyper-releases/issues/203) — Windows 10 / LazyTyper 1.8.9；旧 APP ID + Access Token 过期后返回无权限，控制台截图提示新版 API 使用 API Key。
+- [LazyTyper-releases issue #207](https://github.com/oldcai/LazyTyper-releases/issues/207) — Windows 10 / `v1.9.0-nightly.5`；流式识别可用，但“测试并选中”走错 batch 权限路径并阻止保存，`v1.9.0-nightly.7-windows` 提供升级验证路径。

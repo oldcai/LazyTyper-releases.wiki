@@ -35,13 +35,27 @@ See the [Doubao Streaming ASR WebSocket documentation](https://docs.volcengine.c
 
 ## Current API Key / Agent Plan support
 
-The public Windows release [`v1.9.0-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.5-windows) explicitly adds Volcengine's current **API Key** and **Agent Plan** authentication methods.
+The public Windows release [`v1.9.0-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.5-windows) first added Volcengine's current **API Key** and **Agent Plan** authentication methods.
 
 If you are on Windows 10/11 with LazyTyper `1.8.9` or older and your legacy APP ID / Access Token has expired:
 
-1. Upgrade to that Windows release or a newer one.
+1. Upgrade to the latest Windows release.
 2. In the Volcengine provider settings, choose the current API Key / Agent Plan path that matches your account.
 3. Do not reuse expired legacy APP ID / Access Token credentials or paste an API Key into legacy fields.
+
+## Transcription works, but **Test & Select** still says `resourceId ... is not allowed`
+
+Windows `v1.9.0-nightly.5` had a narrower failure mode: **Streaming Recognition 2.0 could transcribe successfully, while Test & Select still returned `resourceId volc.seedasr.auc is not allowed`, and a replacement API Key appeared not to save.**
+
+That combination does not necessarily mean the service is inactive. The old test path incorrectly used the HTTP recording-file/batch permission check for a streaming model. A failed test then blocked saving, creating all three symptoms at once: working transcription, failed testing, and an apparently unsaved key.
+
+The public Windows build [`v1.9.0-nightly.7-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.0-nightly.7-windows) includes the corrected setup path. After upgrading:
+
+1. Select **Streaming Recognition 2.0**.
+2. Run **Test & Select** again.
+3. Try replacing and saving the redacted API Key.
+
+If the same error remains, report the exact version and complete error text. Never post an unredacted key.
 
 This shipped-status statement is limited to the verified Windows asset. For other platforms, check the matching platform's public release notes and installer assets before assuming coverage.
 
@@ -59,3 +73,4 @@ Do not post unredacted keys or tokens.
 
 - [LazyTyper-releases issue #57](https://github.com/oldcai/LazyTyper-releases/issues/57)
 - [LazyTyper-releases issue #203](https://github.com/oldcai/LazyTyper-releases/issues/203) — Windows 10 / LazyTyper 1.8.9; the expired legacy APP ID + Access Token returned a permission error, while the current console screenshot directs new API access to API Keys.
+- [LazyTyper-releases issue #207](https://github.com/oldcai/LazyTyper-releases/issues/207) — Windows 10 / `v1.9.0-nightly.5`; streaming transcription worked, but Test & Select used the wrong batch-permission path and blocked saving, with `v1.9.0-nightly.7-windows` providing the upgrade-verification path.
