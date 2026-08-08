@@ -14,5 +14,8 @@ To stop and keep the recording:
 
 `Esc` can behave differently after recording has already stopped—for example, during an optional AI-processing stage it may skip that stage and output the current text. That is a different phase from cancelling an active recording.
 
+## Related
+- [Recording disappears after an audio-device change](Recording-Disappears-After-Audio-Device-Change) — an audio-device transition should not silently destroy the recorded session.
+
 ## Source
 - [LazyTyper-releases issue #204](https://github.com/oldcai/LazyTyper-releases/issues/204)

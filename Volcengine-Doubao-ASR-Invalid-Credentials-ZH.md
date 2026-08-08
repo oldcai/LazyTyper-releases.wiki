@@ -72,5 +72,6 @@ Windows 公共版 [`v1.9.0-nightly.7-windows`](https://github.com/oldcai/LazyTyp
 ## 来源
 
 - [LazyTyper-releases issue #57](https://github.com/oldcai/LazyTyper-releases/issues/57)
+- [LazyTyper-releases issue #170](https://github.com/oldcai/LazyTyper-releases/issues/170) — 新版火山引擎 API 接入的原始需求；报告者使用 Windows 11 和 macOS。维护者确认 API Key / Agent Plan 支持已实现并测试后关闭 source，但该线程没有单独确认 macOS 实际使用成功。
 - [LazyTyper-releases issue #203](https://github.com/oldcai/LazyTyper-releases/issues/203) — Windows 10 / LazyTyper 1.8.9；旧 APP ID + Access Token 过期后返回无权限，控制台截图提示新版 API 使用 API Key。
 - [LazyTyper-releases issue #207](https://github.com/oldcai/LazyTyper-releases/issues/207) — Windows 10 / `v1.9.0-nightly.5`；流式识别可用，但“测试并选中”走错 batch 权限路径并阻止保存，`v1.9.0-nightly.7-windows` 提供升级验证路径。

@@ -72,5 +72,6 @@ Do not post unredacted keys or tokens.
 ## Source
 
 - [LazyTyper-releases issue #57](https://github.com/oldcai/LazyTyper-releases/issues/57)
+- [LazyTyper-releases issue #170](https://github.com/oldcai/LazyTyper-releases/issues/170) — original request for the current Volcengine API access path; the reporter uses Windows 11 and macOS. The source was closed after the maintainer confirmed API Key / Agent Plan support was implemented and tested, but the thread did not independently confirm successful macOS use.
 - [LazyTyper-releases issue #203](https://github.com/oldcai/LazyTyper-releases/issues/203) — Windows 10 / LazyTyper 1.8.9; the expired legacy APP ID + Access Token returned a permission error, while the current console screenshot directs new API access to API Keys.
 - [LazyTyper-releases issue #207](https://github.com/oldcai/LazyTyper-releases/issues/207) — Windows 10 / `v1.9.0-nightly.5`; streaming transcription worked, but Test & Select used the wrong batch-permission path and blocked saving, with `v1.9.0-nightly.7-windows` providing the upgrade-verification path.

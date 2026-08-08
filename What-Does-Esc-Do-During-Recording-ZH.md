@@ -14,5 +14,8 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/What-Does-Es
 
 录音已经结束后，`Esc` 在可选 AI 处理阶段可能用于跳过当前处理并输出已有文字；这和“录音中按 Esc 取消录音”是不同阶段。
 
+## 相关页面
+- [切换音频设备后录音记录消失](Recording-Disappears-After-Audio-Device-Change-ZH) — 音频设备变化不应把已经录下的会话静默删除。
+
 ## 来源
 - [LazyTyper-releases issue #204](https://github.com/oldcai/LazyTyper-releases/issues/204)

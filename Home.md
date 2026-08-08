@@ -5,6 +5,8 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 ## FAQ (English)
 
 - [What does Esc do during recording?](https://github.com/oldcai/LazyTyper-releases/wiki/What-Does-Esc-Do-During-Recording)
+- [Recording disappears after an audio-device change](https://github.com/oldcai/LazyTyper-releases/wiki/Recording-Disappears-After-Audio-Device-Change)
+- [Follow the system light/dark theme](https://github.com/oldcai/LazyTyper-releases/wiki/Follow-System-Theme)
 - [Where is the minimum length threshold for AI polishing?](https://github.com/oldcai/LazyTyper-releases/wiki/Where-Is-The-Minimum-Length-Threshold-For-AI-Polishing)
 - [AI polishing is too slow / How to disable thinking mode](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Is-Too-Slow)
 - [AI polishing answers the transcript instead of cleaning it](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Answers-the-Transcript)
@@ -24,6 +26,8 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 ## FAQ（中文）
 
 - [录音过程中按 Esc 会发生什么？](https://github.com/oldcai/LazyTyper-releases/wiki/What-Does-Esc-Do-During-Recording-ZH)
+- [切换音频设备后录音记录消失](https://github.com/oldcai/LazyTyper-releases/wiki/Recording-Disappears-After-Audio-Device-Change-ZH)
+- [主题如何跟随系统自动切换](https://github.com/oldcai/LazyTyper-releases/wiki/Follow-System-Theme-ZH)
 - [“超过多少字符才激活润色” 的配置在哪里？](https://github.com/oldcai/LazyTyper-releases/wiki/Where-Is-The-Minimum-Length-Threshold-For-AI-Polishing-ZH)
 - [AI 润色太慢 / 怎么关闭思考模式](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Is-Too-Slow-ZH)
 - [AI 润色直接回答了原文，而不是整理文本](https://github.com/oldcai/LazyTyper-releases/wiki/AI-Polishing-Answers-the-Transcript-ZH)
