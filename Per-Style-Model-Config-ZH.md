@@ -30,3 +30,8 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/Per-Style-Mo
   - 版本号
   - 复现步骤
   - 截图
+
+## 相关页面
+
+- [在所有场景使用默认 AI 润色风格](https://github.com/oldcai/LazyTyper-releases/wiki/Global-Default-AI-Polishing-Style-ZH)
+- [使用自定义 AI 模型名](https://github.com/oldcai/LazyTyper-releases/wiki/Use-Custom-AI-Model-Names-ZH)

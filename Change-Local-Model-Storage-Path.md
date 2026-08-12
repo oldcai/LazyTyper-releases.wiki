@@ -19,10 +19,11 @@ If local ASR models are filling the system drive, newer LazyTyper builds let you
 ## Notes
 
 - This setting controls local model storage, not the application install directory.
+- The main app-data directory may still be created on the system drive for settings, logs, and other app data. That is expected; check whether the large model files themselves remain under the old `local-models` directory.
 - LazyTyper may reject a target directory if it is not writable or already contains unrelated files, to avoid overwriting user data.
 - If models still download to the old path after changing the setting, reply with the LazyTyper version, OS, chosen path, and a screenshot.
 
 ## Related
 
 - 中文: [修改本地模型存储路径](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path-ZH)
-- Source: [LazyTyper-releases#143](https://github.com/oldcai/LazyTyper-releases/issues/143)
+- Sources: [LazyTyper-releases#143](https://github.com/oldcai/LazyTyper-releases/issues/143), [#213](https://github.com/oldcai/LazyTyper-releases/issues/213)

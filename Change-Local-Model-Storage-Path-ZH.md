@@ -19,11 +19,12 @@
 ## 注意
 
 - 这是“本地模型存储路径”，不等同于应用安装目录。
+- 即使模型已迁到 D 盘，系统盘上的应用数据根目录仍可能为了保存设置、日志和其它数据而继续存在；这属于正常情况。请检查旧路径的 `local-models` 下面是否仍有大体积模型文件，而不是只看 `com.lazytyper.desktop` 根目录是否存在。
 - 如果选择的目标目录不可写，或者目标目录里已有不相关文件，LazyTyper 可能会拒绝迁移以避免覆盖用户数据。
 - 如果迁移后模型仍然下载到旧位置，请在 issue 里补充 LazyTyper 版本号、系统、你设置的新路径，以及截图。
 
 ## Related
 
 - English: [Change Local Model Storage Path](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path)
-- Source: [LazyTyper-releases#143](https://github.com/oldcai/LazyTyper-releases/issues/143)
+- Sources: [LazyTyper-releases#143](https://github.com/oldcai/LazyTyper-releases/issues/143), [#213](https://github.com/oldcai/LazyTyper-releases/issues/213)
 - Related feature request: [Portable / no-install package with colocated data and models](https://github.com/oldcai/LazyTyper-releases/wiki/Portable-LazyTyper-ZH)（如果页面不存在，以主仓库便携版需求为准）

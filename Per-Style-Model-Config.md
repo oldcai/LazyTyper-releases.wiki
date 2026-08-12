@@ -30,3 +30,8 @@ Open the **settings button next to Styles**, enable **Advanced Mode**, and then 
   - app version
   - exact reproduction steps
   - screenshots
+
+## Related
+
+- [Use one default AI polishing Style everywhere](https://github.com/oldcai/LazyTyper-releases/wiki/Global-Default-AI-Polishing-Style)
+- [Use custom AI model names](https://github.com/oldcai/LazyTyper-releases/wiki/Use-Custom-AI-Model-Names)
