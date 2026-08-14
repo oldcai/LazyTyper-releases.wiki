@@ -27,6 +27,15 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Change local model storage path](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path)
 - [Privacy opt-out still sends analytics requests](https://github.com/oldcai/LazyTyper-releases/wiki/Privacy-Opt-Out-Still-Sends-Analytics-Requests)
 - [Volcengine / Doubao ASR says API credentials are invalid](https://github.com/oldcai/LazyTyper-releases/wiki/Volcengine-Doubao-ASR-Invalid-Credentials)
+- [Batch export notes to Markdown or TXT](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Export-Notes)
+- [Cloud ASR vocabulary and context hints](https://github.com/oldcai/LazyTyper-releases/wiki/Cloud-ASR-Vocabulary-and-Context-Hints)
+- [Keep the microphone responsive with idle auto-release](https://github.com/oldcai/LazyTyper-releases/wiki/Microphone-Idle-Auto-Release)
+- [Install LazyTyper with Homebrew](https://github.com/oldcai/LazyTyper-releases/wiki/Install-LazyTyper-with-Homebrew)
+- [Windows Esc stays stuck after mouse-button recording](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Esc-Stuck-After-Mouse-Button-Recording)
+- [Model-test dialog hotkey does not respond](https://github.com/oldcai/LazyTyper-releases/wiki/Model-Test-Dialog-Hotkey-Not-Responding)
+- [Batch compare AI polishing models](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Compare-AI-Polishing-Models)
+- [Paste the previous result with AI polishing](https://github.com/oldcai/LazyTyper-releases/wiki/Paste-Previous-Result-with-AI-Polishing)
+- [External recording control with CLI and MCP](https://github.com/oldcai/LazyTyper-releases/wiki/External-Recording-Control-with-CLI-and-MCP)
 
 ## FAQ（中文）
 
@@ -53,6 +62,15 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [修改本地模型存储路径](https://github.com/oldcai/LazyTyper-releases/wiki/Change-Local-Model-Storage-Path-ZH)
 - [关闭隐私/统计后仍有分析请求](https://github.com/oldcai/LazyTyper-releases/wiki/Privacy-Opt-Out-Still-Sends-Analytics-Requests-ZH)
 - [火山引擎 / 豆包语音识别提示 API credentials 无效](https://github.com/oldcai/LazyTyper-releases/wiki/Volcengine-Doubao-ASR-Invalid-Credentials-ZH)
+- [批量导出笔记为 Markdown 或 TXT](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Export-Notes-ZH)
+- [云端 ASR 的词表与上下文提示](https://github.com/oldcai/LazyTyper-releases/wiki/Cloud-ASR-Vocabulary-and-Context-Hints-ZH)
+- [保持麦克风响应，同时在空闲后自动释放](https://github.com/oldcai/LazyTyper-releases/wiki/Microphone-Idle-Auto-Release-ZH)
+- [使用 Homebrew 安装 LazyTyper](https://github.com/oldcai/LazyTyper-releases/wiki/Install-LazyTyper-with-Homebrew-ZH)
+- [Windows 鼠标侧键录音后 Esc 被卡住](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Esc-Stuck-After-Mouse-Button-Recording-ZH)
+- [模型测试弹窗里的快捷键没有反应](https://github.com/oldcai/LazyTyper-releases/wiki/Model-Test-Dialog-Hotkey-Not-Responding-ZH)
+- [批量对比 AI 润色模型](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Compare-AI-Polishing-Models-ZH)
+- [粘贴上次结果时按需补做 AI 润色](https://github.com/oldcai/LazyTyper-releases/wiki/Paste-Previous-Result-with-AI-Polishing-ZH)
+- [使用 CLI 和 MCP 外部控制录音](https://github.com/oldcai/LazyTyper-releases/wiki/External-Recording-Control-with-CLI-and-MCP-ZH)
 
 ## Linux Troubleshooting
 
