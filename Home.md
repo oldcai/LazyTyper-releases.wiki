@@ -30,6 +30,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Batch export notes to Markdown or TXT](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Export-Notes)
 - [Cloud ASR vocabulary and context hints](https://github.com/oldcai/LazyTyper-releases/wiki/Cloud-ASR-Vocabulary-and-Context-Hints)
 - [Keep the microphone responsive with idle auto-release](https://github.com/oldcai/LazyTyper-releases/wiki/Microphone-Idle-Auto-Release)
+- [Linux recording memory grows by gigabytes and can trigger OOM](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Recording-Memory-Growth-and-OOM)
 - [Install LazyTyper with Homebrew](https://github.com/oldcai/LazyTyper-releases/wiki/Install-LazyTyper-with-Homebrew)
 - [Windows Esc stays stuck after mouse-button recording](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Esc-Stuck-After-Mouse-Button-Recording)
 - [Model-test dialog hotkey does not respond](https://github.com/oldcai/LazyTyper-releases/wiki/Model-Test-Dialog-Hotkey-Not-Responding)
@@ -65,6 +66,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [批量导出笔记为 Markdown 或 TXT](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Export-Notes-ZH)
 - [云端 ASR 的词表与上下文提示](https://github.com/oldcai/LazyTyper-releases/wiki/Cloud-ASR-Vocabulary-and-Context-Hints-ZH)
 - [保持麦克风响应，同时在空闲后自动释放](https://github.com/oldcai/LazyTyper-releases/wiki/Microphone-Idle-Auto-Release-ZH)
+- [Linux 录音时内存持续暴涨并触发 OOM](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Recording-Memory-Growth-and-OOM-ZH)
 - [使用 Homebrew 安装 LazyTyper](https://github.com/oldcai/LazyTyper-releases/wiki/Install-LazyTyper-with-Homebrew-ZH)
 - [Windows 鼠标侧键录音后 Esc 被卡住](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Esc-Stuck-After-Mouse-Button-Recording-ZH)
 - [模型测试弹窗里的快捷键没有反应](https://github.com/oldcai/LazyTyper-releases/wiki/Model-Test-Dialog-Hotkey-Not-Responding-ZH)
@@ -76,6 +78,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 
 - [Hotkey Not Working on Linux Wayland](https://github.com/oldcai/LazyTyper-releases/wiki/Hotkey-Not-Working-on-Linux-Wayland) - Zorin OS 18 / GNOME / Wayland
 - [LazyTyper X11 Debian 13.2 KDE FAQ](https://github.com/oldcai/LazyTyper-releases/wiki/LazyTyper-X11-Debian-13.2-KDE-FAQ) - Debian 13.2 / KDE / X11 / NVIDIA
+- [Recording memory grows until OOM](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Recording-Memory-Growth-and-OOM) / [录音时内存暴涨并触发 OOM](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Recording-Memory-Growth-and-OOM-ZH) - Ubuntu 24.04 / GNOME Wayland / AMD Cezanne-Vega
 
 - [Why does the first recognition look wrong, but re-recognition fixes it?](AI-Polishing-Can-Change-Recognition-Results)
 - [为什么第一次识别错，重新识别后又变对？](AI-Polishing-Can-Change-Recognition-Results-ZH)
