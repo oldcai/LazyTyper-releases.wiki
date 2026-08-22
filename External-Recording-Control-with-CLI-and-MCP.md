@@ -40,6 +40,26 @@ The controls are present in the public [Windows `v1.9.2-nightly.3`](https://gith
 
 If the upgraded build says `HTTP Server: not running`, inspect **Logs & Diagnostics** for a bind error. Running the older `v1.9.1` as administrator will not add controls that are not present in that version.
 
+### Windows: no available port in `52718-52727`
+
+The companion can install successfully while recording controls and the OpenAI API listener still fail to start. The exact error may be:
+
+```text
+MCP installed but recording controls could not be enabled: No available port found on 127.0.0.1 in range 52718-52727; listener convergence failed: No available port found on 127.0.0.1 in range 52718-52727
+```
+
+This means every port in LazyTyper's current candidate range is unavailable. On Windows, a port can be blocked by an **excluded port range** maintained by WinNAT, Hyper-V, WSL, Docker, VPN/networking software, or system dynamic-port policy even when no ordinary listening process appears.
+
+Use this read-only PowerShell check:
+
+```powershell
+netsh interface ipv4 show excludedportrange protocol=tcp
+```
+
+If an excluded range covers all of `52718-52727`, that explains the failure. A user in [issue #218](https://github.com/oldcai/LazyTyper-releases/issues/218#issuecomment-5379927408) restored service by stopping WinNAT and moving the machine-wide dynamic TCP range, but that is an **advanced, system-wide workaround**, not a general installation step. It can affect WSL, Hyper-V, Docker, VPNs, and other networking components. Do not copy commands that stop WinNAT or rewrite the dynamic range unless you understand and can reverse their effect.
+
+Prefer closing the application that owns a normal port, correcting the specific conflicting networking policy, or upgrading to a LazyTyper build with wider persistent port selection when available. After the conflict is resolved, restart LazyTyper and install/update the MCP companion again.
+
 ## 3. Let AI assistants use LazyTyper through MCP or CLI
 
 The installed `lazytyper-mcp` companion provides:

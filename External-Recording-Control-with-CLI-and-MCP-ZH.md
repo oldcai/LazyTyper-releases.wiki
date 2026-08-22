@@ -40,6 +40,26 @@ Issue #218 的截图是 Windows 稳定版 `v1.9.1`。该版本的 MCP 页面只�
 
 如果升级后页面显示 `HTTP Server: not running`，再查看 **日志与诊断**中的端口绑定错误。仅以管理员身份重开旧版 `v1.9.1` 不会增加缺失的 OpenAI API 控件。
 
+### Windows：`52718-52727` 没有可用端口
+
+companion 可能已经安装成功，但录音控制和 OpenAI API listener 仍然启动失败。完整错误可能是：
+
+```text
+MCP installed but recording controls could not be enabled: No available port found on 127.0.0.1 in range 52718-52727; listener convergence failed: No available port found on 127.0.0.1 in range 52718-52727
+```
+
+这表示 LazyTyper 当前尝试的端口全部不可用。在 Windows 上，即使没有普通进程正在监听，端口也可能被 WinNAT、Hyper-V、WSL、Docker、VPN/网络软件或系统动态端口策略加入 **excluded port range（排除端口范围）**。
+
+可以先用这个只读 PowerShell 命令检查：
+
+```powershell
+netsh interface ipv4 show excludedportrange protocol=tcp
+```
+
+如果排除范围完整覆盖 `52718-52727`，就能解释这个错误。[Issue #218 的用户](https://github.com/oldcai/LazyTyper-releases/issues/218#issuecomment-5379927408) 通过停止 WinNAT 并移动整台机器的动态 TCP 端口范围恢复了服务，但这是**影响全局网络的高级 workaround**，不是普通安装步骤；可能影响 WSL、Hyper-V、Docker、VPN 等组件。除非清楚影响并知道如何恢复，否则不要直接照抄停止 WinNAT 或重写动态端口范围的命令。
+
+优先处理占用普通端口的具体应用或冲突网络策略；也可以升级到后续支持更宽且持久化端口选择的 LazyTyper 版本。冲突解除后，重启 LazyTyper，再安装或更新 MCP companion。
+
 ## 3. 让 AI 助手通过 MCP 或 CLI 使用 LazyTyper
 
 安装后的 `lazytyper-mcp` companion 提供：
