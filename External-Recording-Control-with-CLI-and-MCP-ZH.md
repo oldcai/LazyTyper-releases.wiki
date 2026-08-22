@@ -12,7 +12,7 @@ LazyTyper 支持三个不同方向的集成，不要把它们混在一起。
 - **模型**：自建服务接受的模型 ID
 - **API 密钥**：只有自建服务要求鉴权时才需要填写
 
-此时 LazyTyper 是客户端，会把录音发送到这个 endpoint。这个就是 [issue #218](https://github.com/oldcai/LazyTyper-releases/issues/218) 用户需要的用法，不需要新增功能。
+此时 LazyTyper 是客户端，会把录音发送到这个 endpoint。
 
 ## 2. 让其他程序通过 HTTP 调用 LazyTyper
 
@@ -24,6 +24,21 @@ LazyTyper 也能把当前配置的转写流程作为 OpenAI 兼容 HTTP API 提�
 - `POST /v1/audio/transcriptions`
 
 默认只监听本机 loopback。如需让同一局域网的其他设备调用，必须显式打开 **局域网访问**。
+
+[Issue #218](https://github.com/oldcai/LazyTyper-releases/issues/218) 最终确认需要的是这个方向：让其他程序调用 LazyTyper，而不是让 LazyTyper 调用另一台 ASR 服务。
+
+### Windows 版本说明
+
+Issue #218 的截图是 Windows 稳定版 `v1.9.1`。该版本的 MCP 页面只有 companion 安装与 Claude/Codex 配置，看不到 **OpenAI API** 标签、HTTP Server 端口和 Base URL；这并不代表端口监听失败。
+
+这些控件已包含在公开的 [Windows `v1.9.2-nightly.3`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.3-windows) 及后续版本中。升级后进入 **设置 → MCP 服务器**，安装或更新 companion；页面应显示：
+
+- `HTTP 服务器：端口 …`
+- **OpenAI API** 标签
+- Base URL
+- **局域网访问**开关
+
+如果升级后页面显示 `HTTP Server: not running`，再查看 **日志与诊断**中的端口绑定错误。仅以管理员身份重开旧版 `v1.9.1` 不会增加缺失的 OpenAI API 控件。
 
 ## 3. 让 AI 助手通过 MCP 或 CLI 使用 LazyTyper
 
