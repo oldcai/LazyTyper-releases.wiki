@@ -37,6 +37,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Batch compare AI polishing models](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Compare-AI-Polishing-Models)
 - [Paste the previous result with AI polishing](https://github.com/oldcai/LazyTyper-releases/wiki/Paste-Previous-Result-with-AI-Polishing)
 - [OpenAI-compatible ASR, HTTP API, CLI and MCP](https://github.com/oldcai/LazyTyper-releases/wiki/External-Recording-Control-with-CLI-and-MCP)
+- [Linux terminal: recognition succeeds but text is not inserted](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Terminal-Text-Insertion)
 - [Group vocabulary and text replacements into termbases](https://github.com/oldcai/LazyTyper-releases/wiki/Group-Vocabulary-and-Text-Replacements)
 
 ## FAQ（中文）
@@ -74,6 +75,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [批量对比 AI 润色模型](https://github.com/oldcai/LazyTyper-releases/wiki/Batch-Compare-AI-Polishing-Models-ZH)
 - [粘贴上次结果时按需补做 AI 润色](https://github.com/oldcai/LazyTyper-releases/wiki/Paste-Previous-Result-with-AI-Polishing-ZH)
 - [OpenAI 兼容 ASR、对外 HTTP API、CLI 与 MCP](https://github.com/oldcai/LazyTyper-releases/wiki/External-Recording-Control-with-CLI-and-MCP-ZH)
+- [Linux 终端：已识别但文字没有输入](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Terminal-Text-Insertion-ZH)
 - [把易错词和文本替换按术语库分组](https://github.com/oldcai/LazyTyper-releases/wiki/Group-Vocabulary-and-Text-Replacements-ZH)
 
 ## Linux Troubleshooting

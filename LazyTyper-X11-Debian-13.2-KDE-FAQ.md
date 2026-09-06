@@ -73,6 +73,8 @@ Sample format 'f32' is not supported by hardware
 sudo apt install xdotool xclip
 ```
 
+For cross-distribution guidance, including the confirmed Ubuntu 26.04 `Ctrl+Shift+V` workaround, see [Linux terminal: recognition succeeds but text is not inserted](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Terminal-Text-Insertion).
+
 ---
 
 *Contributor: 炳金*
