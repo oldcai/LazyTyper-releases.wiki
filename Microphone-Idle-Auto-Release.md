@@ -8,6 +8,14 @@ Keeping a microphone active reduces startup delay for the next recording, which 
 
 This setting is included in current `v1.9.2` nightly builds (macOS/Windows from `nightly.1`, Linux from `nightly.2`). LazyTyper provides **Idle auto release** under the **Keep microphone active** setting. After the selected idle period, the microphone is released; the next recording activates it again and may have a small startup delay.
 
+## What “active” means — and what it does not mean
+
+**Keep microphone active** keeps the input audio stream/device warm after a recording so the next recording can start faster, especially with Bluetooth microphones. The operating system may therefore show that the microphone is in use even while the user is not speaking.
+
+This is different from a logical LazyTyper recording. An idle warm stream should not enter the `recording` state, show a live recording waveform, append audio to a new history item, or produce transcription text. If those happen while the user is idle, treat it as a separate recording-state/privacy bug rather than normal keep-microphone behavior.
+
+When triaging a report, first ask one minimal discriminator: **does the user see only the OS microphone-use indicator, or does LazyTyper also show an active recording/waveform or create audio/history?**
+
 ## Recommended setup
 
 1. Open **Settings → Data & Privacy → Performance**.
@@ -24,3 +32,4 @@ A reporter confirmed the 15-minute setting works in practice.
 ## Source
 
 - [LazyTyper-releases issue #158](https://github.com/oldcai/LazyTyper-releases/issues/158)
+- [LazyTyper-releases issue #222](https://github.com/oldcai/LazyTyper-releases/issues/222) — example of distinguishing an OS microphone-use indicator from unintended logical recording.
