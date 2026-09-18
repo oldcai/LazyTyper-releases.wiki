@@ -49,9 +49,20 @@ Therefore:
 
 LazyTyper's current diagnostics distinguish encoder GPU intent from the expected `decoder_residency=cpu_by_firered_design`. Future full-pipeline acceleration would require an upstream decoder GPU/Q4_K kernel path or a different model/quantization route; it is not a simple settings toggle today.
 
+## Latest Windows diagnostic example
+
+A public Windows [`v1.9.2-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows) retest on an RTX 3060 Laptop reported:
+
+- `preflight_backend=vulkan`, the RTX 3060 selected, and `preflight_encoder_gpu_enabled=true`;
+- `preflight_decoder_residency=cpu_by_firered_design` and `preflight_fallback_reason=none`;
+- a 6.78-second sample taking 5.26–5.86 seconds to decode on warm runs (RTF 0.777–0.865).
+
+This confirms that the encoder GPU path can be selected without making the Q4_K decoder GPU-accelerated. The near-real-time performance report therefore remains open as a throughput/backend investigation, not a missing-GPU or missing-DLL diagnosis. See the source retest log [here](https://github.com/oldcai/LazyTyper-releases/issues/214#issuecomment-5710307033).
+
 The continuing performance/backend investigation originated from [issue #214](https://github.com/oldcai/LazyTyper-releases/issues/214). See the public upstream implementation notes in the [FireRed encoder GPU A/B harness](https://github.com/oldcai/CrispASR/blob/main/tools/kaggle/firered-enc-gpu-ab/crispasr-firered-enc-gpu-ab.py).
 
 ## Source
 
 - [LazyTyper-releases issue #200](https://github.com/oldcai/LazyTyper-releases/issues/200)
 - [LazyTyper-releases issue #214](https://github.com/oldcai/LazyTyper-releases/issues/214#issuecomment-5665297883)
+- [LazyTyper-releases issue #214 latest Windows retest](https://github.com/oldcai/LazyTyper-releases/issues/214#issuecomment-5710307033)

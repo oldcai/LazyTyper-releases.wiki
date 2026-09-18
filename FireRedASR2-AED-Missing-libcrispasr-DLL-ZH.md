@@ -49,9 +49,20 @@ CrispASR 的 ggml runtime 支持 GPU 后端，但 FireRedASR2-AED Q4_K 当前并
 
 LazyTyper 当前诊断会把 encoder GPU intent 和预期的 `decoder_residency=cpu_by_firered_design` 分开记录。未来要实现全流水线加速，需要上游提供 decoder GPU/Q4_K kernel 路径，或改用不同模型/量化路径；目前不是简单设置开关可以解决的问题。
 
+## 最新 Windows 诊断例子
+
+一次公开的 Windows [`v1.9.2-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows) 复测使用 RTX 3060 Laptop，日志显示：
+
+- `preflight_backend=vulkan`，选择了 RTX 3060，并且 `preflight_encoder_gpu_enabled=true`；
+- `preflight_decoder_residency=cpu_by_firered_design`，`preflight_fallback_reason=none`；
+- 同一个 6.78 秒样本，warm 运行的 decode 耗时为 5.26–5.86 秒（RTF 0.777–0.865）。
+
+这确认了 encoder 可以选择 GPU，但不会让 Q4_K decoder 也变成 GPU 路径。因此，接近实时的性能问题仍是吞吐 / 后端调查，不应误判为显卡完全没有使用，也不等同于缺 DLL。复测日志见[这里](https://github.com/oldcai/LazyTyper-releases/issues/214#issuecomment-5710307033)。
+
 这条性能 / 后端调查最初来自 [issue #214](https://github.com/oldcai/LazyTyper-releases/issues/214)。上游实现细节见公开的 [FireRed encoder GPU A/B harness](https://github.com/oldcai/CrispASR/blob/main/tools/kaggle/firered-enc-gpu-ab/crispasr-firered-enc-gpu-ab.py)。
 
 ## 来源
 
 - [LazyTyper-releases issue #200](https://github.com/oldcai/LazyTyper-releases/issues/200)
 - [LazyTyper-releases issue #214](https://github.com/oldcai/LazyTyper-releases/issues/214#issuecomment-5665297883)
+- [LazyTyper-releases issue #214 最新 Windows 复测](https://github.com/oldcai/LazyTyper-releases/issues/214#issuecomment-5710307033)
