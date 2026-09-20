@@ -14,6 +14,10 @@ LazyTyper 支持三个不同方向的集成，不要把它们混在一起。
 
 此时 LazyTyper 是客户端，会把录音发送到这个 endpoint。
 
+**模型** 栏已经可以填自定义 ID，默认值只是 `whisper-1`。把服务要求的模型名填进去即可。这和 [自定义 AI 润色模型名](Use-Custom-AI-Model-Names-ZH) 不是同一项设置。如果对方接口其实是 Chat Completions（`/v1/chat/completions`）而不是 `/v1/audio/transcriptions`，只改模型名还是会对不上。
+
+来源：[LazyTyper-releases#227](https://github.com/oldcai/LazyTyper-releases/issues/227)
+
 ## 2. 让其他程序通过 HTTP 调用 LazyTyper
 
 LazyTyper 也能把当前配置的转写流程作为 OpenAI 兼容 HTTP API 提供给外部程序。进入 **设置 → 系统 → MCP Server**，安装或更新 companion，然后使用页面显示的 Base URL。

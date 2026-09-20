@@ -39,6 +39,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Paste the previous result with AI polishing](https://github.com/oldcai/LazyTyper-releases/wiki/Paste-Previous-Result-with-AI-Polishing)
 - [OpenAI-compatible ASR, HTTP API, CLI and MCP](https://github.com/oldcai/LazyTyper-releases/wiki/External-Recording-Control-with-CLI-and-MCP)
 - [Linux terminal: recognition succeeds but text is not inserted](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Terminal-Text-Insertion)
+- [Linux tar.gz is missing local-model worker binaries](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Tarball-Missing-Local-Model-Workers)
 - [Group vocabulary and text replacements into termbases](https://github.com/oldcai/LazyTyper-releases/wiki/Group-Vocabulary-and-Text-Replacements)
 
 ## FAQ（中文）
@@ -78,6 +79,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [粘贴上次结果时按需补做 AI 润色](https://github.com/oldcai/LazyTyper-releases/wiki/Paste-Previous-Result-with-AI-Polishing-ZH)
 - [OpenAI 兼容 ASR、对外 HTTP API、CLI 与 MCP](https://github.com/oldcai/LazyTyper-releases/wiki/External-Recording-Control-with-CLI-and-MCP-ZH)
 - [Linux 终端：已识别但文字没有输入](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Terminal-Text-Insertion-ZH)
+- [Linux tar.gz 缺少本地模型 worker](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Tarball-Missing-Local-Model-Workers-ZH)
 - [把易错词和文本替换按术语库分组](https://github.com/oldcai/LazyTyper-releases/wiki/Group-Vocabulary-and-Text-Replacements-ZH)
 
 ## Linux Troubleshooting
@@ -85,6 +87,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [Hotkey Not Working on Linux Wayland](https://github.com/oldcai/LazyTyper-releases/wiki/Hotkey-Not-Working-on-Linux-Wayland) - Zorin OS 18 / GNOME / Wayland
 - [LazyTyper X11 Debian 13.2 KDE FAQ](https://github.com/oldcai/LazyTyper-releases/wiki/LazyTyper-X11-Debian-13.2-KDE-FAQ) - Debian 13.2 / KDE / X11 / NVIDIA
 - [Recording memory grows until OOM](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Recording-Memory-Growth-and-OOM) / [录音时内存暴涨并触发 OOM](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Recording-Memory-Growth-and-OOM-ZH) - Ubuntu 24.04 / GNOME Wayland / AMD Cezanne-Vega
+- [Linux tar.gz missing local-model workers](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Tarball-Missing-Local-Model-Workers) / [Linux tar.gz 缺少本地模型 worker](https://github.com/oldcai/LazyTyper-releases/wiki/Linux-Tarball-Missing-Local-Model-Workers-ZH) - Ubuntu 24.04 / extracted tar.gz
 
 - [Why does the first recognition look wrong, but re-recognition fixes it?](AI-Polishing-Can-Change-Recognition-Results)
 - [为什么第一次识别错，重新识别后又变对？](AI-Polishing-Can-Change-Recognition-Results-ZH)

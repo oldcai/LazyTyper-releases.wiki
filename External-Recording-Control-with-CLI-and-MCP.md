@@ -14,6 +14,10 @@ Choose the **OpenAI-compatible channel** in LazyTyper's speech-recognition provi
 
 LazyTyper acts as the client and sends recorded audio to that endpoint.
 
+The **Model** field already accepts a custom ID. The default is `whisper-1`, but you can replace it with the ID required by your server. This is separate from [custom AI polishing model names](Use-Custom-AI-Model-Names). If the remote service uses Chat Completions (`/v1/chat/completions`) instead of `/v1/audio/transcriptions`, changing the model ID alone is not enough.
+
+Source: [LazyTyper-releases#227](https://github.com/oldcai/LazyTyper-releases/issues/227)
+
 ## 2. Let other applications call LazyTyper over HTTP
 
 LazyTyper also exposes its configured transcription pipeline through an OpenAI-compatible HTTP API. In **Settings → System → MCP Server**, install/update the companion and use the displayed base URL.
