@@ -26,14 +26,11 @@ Unable to locate worker binary: lazytyper-llama-worker
 
 ## 临时办法 / 发布状态
 
-Debian/Ubuntu 可先改用同一 Linux 版本的 DEB，不要用 tar.gz：
+目前最新的公开 Linux 版本是 [`v1.9.2-nightly.6-linux`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-linux)。它的二进制 tar.gz **仍未修复**：检查 `LazyTyper-1.9.2-nightly.6-linux-x64.tar.gz` 后，仍找不到 `lazytyper-aed-worker`、`lazytyper-llama-worker`、`lazytyper-clear-worker`、`lazytyper-whisper-worker` 和 `lazytyper-mcp`。
 
-```bash
-sudo dpkg -i LazyTyper_1.9.2-nightly.5_amd64.deb
-sudo apt-get install -f
-```
+Debian/Ubuntu 可改用同一版本的 [v1.9.2-nightly.6 DEB](https://github.com/oldcai/LazyTyper-releases/releases/download/v1.9.2-nightly.6-linux/LazyTyper_1.9.2-nightly.6_amd64.deb)。已检查该 DEB 的包内容，确认包含这五个 worker 可执行文件。
 
-这只是 **Debian/Ubuntu 的临时办法**，**不等于 tar.gz 已修复**。在后续 Linux 构建把 worker 打进 tarball 之前，应视为 **尚未发布修复**。AppImage / RPM 是否同样缺文件，本页未单独核实。
+因此当前 Linux 修复是**按发布包部分可用**：DEB 包含 worker，tar.gz 仍缺少；RPM / AppImage 是否修复这一问题尚未单独核实。不要只根据 release notes 推断 tar.gz 已修复。
 
 ## 相关页面
 

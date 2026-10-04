@@ -26,14 +26,11 @@ The **same release's DEB** does include:
 
 ## Workaround / release state
 
-On Debian/Ubuntu, install the matching DEB from the same Linux release instead of the tar.gz:
+The latest public Linux release is [`v1.9.2-nightly.6-linux`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-linux). Its binary tarball is still **not fixed**: listing `LazyTyper-1.9.2-nightly.6-linux-x64.tar.gz` shows that it still lacks `lazytyper-aed-worker`, `lazytyper-llama-worker`, `lazytyper-clear-worker`, `lazytyper-whisper-worker`, and `lazytyper-mcp`.
 
-```bash
-sudo dpkg -i LazyTyper_1.9.2-nightly.5_amd64.deb
-sudo apt-get install -f
-```
+For Debian/Ubuntu, use the same release's [v1.9.2-nightly.6 DEB](https://github.com/oldcai/LazyTyper-releases/releases/download/v1.9.2-nightly.6-linux/LazyTyper_1.9.2-nightly.6_amd64.deb) instead. Its package contents were checked and include all five worker executables.
 
-This is a **Debian/Ubuntu workaround only**. It does **not** mean the tarball is fixed. Until a later Linux release includes the workers in the tar.gz, treat the tarball as **not yet published as fixed**. AppImage/RPM were not independently verified for this packaging gap.
+The current Linux repair is therefore **partially published across artifacts**: the DEB contains the workers, the tar.gz still omits them, and RPM/AppImage have not been independently checked for this specific issue. Do not infer that the tarball is fixed from the release notes.
 
 ## Related
 

@@ -17,18 +17,19 @@ The related [Windows duplicate-tray-icon issue family](https://github.com/oldcai
 ## Workaround / fix check
 
 1. If the duplicate appears, exit the responsive LazyTyper instance; the stale icon should disappear with it.
-2. Upgrade to the current public [Windows `v1.9.2-nightly.5` build](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows), then test another sleep → wake cycle.
-3. If the symptom does not recur after several cycles, treat that as a useful validation signal for the tested build. It is not a guarantee for older builds or every Windows lifecycle path.
+2. The reporter was asked to retest on public Windows `v1.9.2-nightly.5`; after several cycles, they said it did not recur, but did not restate the exact tested build.
+3. Treat that as a useful validation signal for the source report, not a guarantee for older builds or every Windows lifecycle path.
 4. If it recurs, record the exact LazyTyper version, Windows version/build, process count, lifecycle trigger, and a screenshot before restarting.
 
-The public Windows release includes the x64 installer, signature, and symbols. The current source report's user said the symptom did not recur after several attempts, but did not restate the exact build in that final confirmation.
+A newer public Windows [`v1.9.2-nightly.6` build](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-windows) is available. Issue #226 does not explicitly confirm a retest on `.6`, so do not attribute a separate `.6` validation to that report.
 
 ## Platform
 
 - Platform: Windows x64
 - Lifecycle: sleep → wake
 - Related environment: Windows 11 25H2, OS build `26200.8875`
-- Public test build: [`v1.9.2-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows)
+- Retest requested at the time: [`v1.9.2-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows); the user did not restate the exact tested build.
+- Newer public build: [`v1.9.2-nightly.6-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-windows); not explicitly confirmed in issue #226.
 
 ## Related source reports
 

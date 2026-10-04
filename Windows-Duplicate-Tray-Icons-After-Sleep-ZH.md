@@ -17,18 +17,19 @@ Windows **睡眠 → 唤醒** 后，任务栏或通知区域的溢出面板里�
 ## 临时办法 / 修复验证
 
 1. 如果出现重复图标，退出那个能响应的 LazyTyper；失效图标应随之消失。
-2. 升级到当前公开的 [Windows `v1.9.2-nightly.5` 构建](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows)，再测试一次睡眠 → 唤醒。
-3. 如果连续测试几次都不再出现，可把它作为该构建下的有效验证信号；这不等于所有旧版本或所有 Windows 生命周期路径都已得到保证。
+2. 当时曾请反馈者在公开 Windows `v1.9.2-nightly.5` 上复测；用户后来表示连续测试几次都未再出现，但没有重写实际测试的完整版本号。
+3. 这只能作为该来源反馈中的有效验证信号，不保证所有旧版本或所有 Windows 生命周期路径都已解决。
 4. 如果再次出现，先记录完整 LazyTyper 版本、Windows 版本/build、进程数量、触发前发生了什么，以及截图，再重启程序。
 
-公开 Windows release 提供 x64 安装包、签名和 symbols。当前来源 issue 的用户最后表示多次测试没有再次出现，但没有在最后一条回复中重新写出具体测试构建。
+目前已有更新的公开 Windows [`v1.9.2-nightly.6`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-windows)。issue #226 没有明确确认在 `.6` 上复测，因此不要把它说成该 issue 已单独验证过的版本。
 
 ## 平台
 
 - 平台：Windows x64
 - 生命周期：睡眠 → 唤醒
 - 相关环境：Windows 11 25H2，OS build `26200.8875`
-- 公开测试构建：[`v1.9.2-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows)
+- 当时请求复测的构建：[`v1.9.2-nightly.5-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-windows)；用户未重述实际测试版本
+- 更新的公开构建：[`v1.9.2-nightly.6-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-windows)；#226 未明确确认在此版本复测
 
 ## 相关来源 issue
 
