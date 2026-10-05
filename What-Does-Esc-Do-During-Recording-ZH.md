@@ -12,10 +12,15 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/What-Does-Es
 - **长按模式：**松开已配置的录音快捷键。
 - **切换 / 智能模式：**再次按下已配置的录音快捷键。
 
+如果只是误触、**不需要**转写结果，请在录音过程中按 `Esc` 取消，不要松开或再次按下录音快捷键。这样会立刻结束本次录音。
+
 录音已经结束后，`Esc` 在可选 AI 处理阶段可能用于跳过当前处理并输出已有文字；这和“录音中按 Esc 取消录音”是不同阶段。
+
+按 `Esc` 不能改变“已经结束一段无语音录音、正在等云端 ASR”的后续等待。那种空结果等待并报错仍是产品缺陷，不是已验证的 workaround。
 
 ## 相关页面
 - [切换音频设备后录音记录消失](Recording-Disappears-After-Audio-Device-Change-ZH) — 音频设备变化不应把已经录下的会话静默删除。
 
 ## 来源
 - [LazyTyper-releases issue #204](https://github.com/oldcai/LazyTyper-releases/issues/204)
+- [LazyTyper-releases issue #231](https://github.com/oldcai/LazyTyper-releases/issues/231) — 误触录音可用 `Esc` 取消；结束无语音录音后等待空结果是另一条缺陷。
