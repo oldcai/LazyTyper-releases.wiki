@@ -18,6 +18,18 @@ LazyTyper 支持三个不同方向的集成，不要把它们混在一起。
 
 来源：[LazyTyper-releases#227](https://github.com/oldcai/LazyTyper-releases/issues/227)
 
+## StepFun / 阶跃星辰语音转写
+
+StepFun 文档中的同步音频转写接口为 `POST https://api.stepfun.com/v1/audio/transcriptions`，当前推荐模型是 `stepaudio-2.5-asr`（文档也列出旧模型名 `step-asr`）。可先在 LazyTyper 的 **OpenAI 兼容渠道**中尝试配置：
+
+- **API Endpoint**：`https://api.stepfun.com/v1/audio/transcriptions`
+- **模型**：`stepaudio-2.5-asr`
+- **API 密钥**：StepFun 平台密钥
+
+这是一条配置建议，不代表已在所有 LazyTyper 版本/渠道组合上完成实测。若请求失败，请提供 LazyTyper 版本和脱敏后的错误文本；不要公开 API 密钥。StepFun 的 `/v1/audio/asr` 与 `/v1/audio/asr/sse` 是不同接口，除非请求格式也匹配，否则不要直接替换此 multipart 转写地址。
+
+来源：[LazyTyper-releases#235](https://github.com/oldcai/LazyTyper-releases/issues/235)；[StepFun 音频转写文档](https://platform.stepfun.com/docs/zh/api-reference/audio/transcriptions)。
+
 ## 2. 让其他程序通过 HTTP 调用 LazyTyper
 
 LazyTyper 也能把当前配置的转写流程作为 OpenAI 兼容 HTTP API 提供给外部程序。进入 **设置 → 系统 → MCP Server**，安装或更新 companion，然后使用页面显示的 Base URL。
@@ -100,3 +112,5 @@ lazytyper-mcp record cancel --session <session-id> --json
 - [LazyTyper-releases issue #218](https://github.com/oldcai/LazyTyper-releases/issues/218)
 - [LazyTyper-releases issue #198](https://github.com/oldcai/LazyTyper-releases/issues/198)
 - [LazyTyper-releases issue #210](https://github.com/oldcai/LazyTyper-releases/issues/210)
+- [LazyTyper-releases issue #235](https://github.com/oldcai/LazyTyper-releases/issues/235)
+- [StepFun 音频转写文档](https://platform.stepfun.com/docs/zh/api-reference/audio/transcriptions)

@@ -18,6 +18,18 @@ The **Model** field already accepts a custom ID. The default is `whisper-1`, but
 
 Source: [LazyTyper-releases#227](https://github.com/oldcai/LazyTyper-releases/issues/227)
 
+## StepFun audio transcription
+
+StepFun's documented synchronous audio-transcription endpoint is `POST https://api.stepfun.com/v1/audio/transcriptions`; its current recommended model is `stepaudio-2.5-asr` (the docs also list the legacy `step-asr` ID). Try it through LazyTyper's **OpenAI-compatible channel** with:
+
+- **API Endpoint**: `https://api.stepfun.com/v1/audio/transcriptions`
+- **Model**: `stepaudio-2.5-asr`
+- **API key**: your StepFun platform key
+
+This is a configuration path, not a claim that every LazyTyper build/provider combination has been tested. If the request fails, report the LazyTyper version and sanitized error text; never post the API key. StepFun's `/v1/audio/asr` and `/v1/audio/asr/sse` are separate APIs and should not be substituted for this multipart transcription endpoint without matching request support.
+
+Source: [LazyTyper-releases#235](https://github.com/oldcai/LazyTyper-releases/issues/235); [StepFun audio transcription docs](https://platform.stepfun.com/docs/zh/api-reference/audio/transcriptions).
+
 ## 2. Let other applications call LazyTyper over HTTP
 
 LazyTyper also exposes its configured transcription pipeline through an OpenAI-compatible HTTP API. In **Settings → System → MCP Server**, install/update the companion and use the displayed base URL.
@@ -100,3 +112,5 @@ Keep the LazyTyper desktop app running while using the HTTP API, CLI, or MCP com
 - [LazyTyper-releases issue #218](https://github.com/oldcai/LazyTyper-releases/issues/218)
 - [LazyTyper-releases issue #198](https://github.com/oldcai/LazyTyper-releases/issues/198)
 - [LazyTyper-releases issue #210](https://github.com/oldcai/LazyTyper-releases/issues/210)
+- [LazyTyper-releases issue #235](https://github.com/oldcai/LazyTyper-releases/issues/235)
+- [StepFun audio transcription docs](https://platform.stepfun.com/docs/zh/api-reference/audio/transcriptions)
