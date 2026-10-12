@@ -2,6 +2,8 @@
 
 [中文说明](Qwen3-ASR-Repeated-or-Garbled-Output-ZH)
 
+Quick links: [Symptom](#symptom) · [Cause](#cause) · [Fix and release state](#fix-and-release-state) · [Platform and settings](#platform-and-settings) · [Related issue family](#related-issue-family)
+
 ## Symptom
 
 A local Qwen3-ASR 1.7B transcription can produce large amounts of repeated or unintelligible text. In the report below, SenseVoice Small worked on the same AMD AI MAX+ 395 system, and Qwen3-ASR also worked on an Intel Arc 140T comparison. The original report used LazyTyper `1.8.7`.
@@ -12,7 +14,7 @@ After `1.8.7`, maintainers identified and fixed multiple Qwen3-ASR failure paths
 
 ## Fix and release state
 
-The current public Windows application build is [`v1.9.2-nightly.6-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-windows), which has a Windows x64 installer asset. The reporter replied “已修正” after being asked to retest that build. The reply did not repeat the exact installed version, so record this as user-confirmed fixed in the latest-build retest thread, not as a claim that all platforms or all Qwen3-ASR errors are fixed.
+The current public Windows stable release is [`v1.9.2-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-windows), with the x64 installer available. The reporter replied “已修正” after being asked to retest Windows [`v1.9.2-nightly.6-windows`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-windows). They did not restate the exact installed version, so record this only as user-confirmed fixed in that retest thread, not proof that all platforms or all Qwen3-ASR errors are fixed. The stable release notes do not name this specific issue, and no separate retest on `v1.9.2-windows` is recorded.
 
 If the same repeated/garbled output returns, update or reopen [LazyTyper-releases#152](https://github.com/oldcai/LazyTyper-releases/issues/152) with the current app version, model variant, and a short redacted output example.
 
