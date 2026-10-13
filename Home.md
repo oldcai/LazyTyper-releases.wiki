@@ -5,6 +5,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 ## FAQ (English)
 
 - [What does Esc do during recording?](https://github.com/oldcai/LazyTyper-releases/wiki/What-Does-Esc-Do-During-Recording)
+- [Silent/empty Volcengine transcription stays in “Transcribing”](https://github.com/oldcai/LazyTyper-releases/wiki/Volcengine-Empty-ASR-Result-Stuck-Transcribing)
 - [Recording disappears after an audio-device change](https://github.com/oldcai/LazyTyper-releases/wiki/Recording-Disappears-After-Audio-Device-Change)
 - [Follow the system light/dark theme](https://github.com/oldcai/LazyTyper-releases/wiki/Follow-System-Theme)
 - [Where is the minimum length threshold for AI polishing?](https://github.com/oldcai/LazyTyper-releases/wiki/Where-Is-The-Minimum-Length-Threshold-For-AI-Polishing)
@@ -47,6 +48,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 ## FAQ（中文）
 
 - [录音过程中按 Esc 会发生什么？](https://github.com/oldcai/LazyTyper-releases/wiki/What-Does-Esc-Do-During-Recording-ZH)
+- [火山语音静音/空结果一直显示“转写中”](https://github.com/oldcai/LazyTyper-releases/wiki/Volcengine-Empty-ASR-Result-Stuck-Transcribing-ZH)
 - [切换音频设备后录音记录消失](https://github.com/oldcai/LazyTyper-releases/wiki/Recording-Disappears-After-Audio-Device-Change-ZH)
 - [主题如何跟随系统自动切换](https://github.com/oldcai/LazyTyper-releases/wiki/Follow-System-Theme-ZH)
 - [“超过多少字符才激活润色” 的配置在哪里？](https://github.com/oldcai/LazyTyper-releases/wiki/Where-Is-The-Minimum-Length-Threshold-For-AI-Polishing-ZH)

@@ -18,6 +18,12 @@ The **Model** field already accepts a custom ID. The default is `whisper-1`, but
 
 Source: [LazyTyper-releases#227](https://github.com/oldcai/LazyTyper-releases/issues/227)
 
+### SiliconFlow documentation
+
+The built-in **Configuration Guide** link previously opened a 404 page. The public Windows `v1.9.2` build now opens the corrected official guide, and the reporter confirmed that it works. For current request details, use [SiliconFlow's audio-transcription API documentation](https://docs.siliconflow.cn/docs/api/audio-transcriptions-post); follow the provider's current endpoint and model requirements.
+
+Source: [LazyTyper-releases#230](https://github.com/oldcai/LazyTyper-releases/issues/230)
+
 ## StepFun audio transcription
 
 StepFun's documented synchronous audio-transcription endpoint is `POST https://api.stepfun.com/v1/audio/transcriptions`; its current recommended model is `stepaudio-2.5-asr` (the docs also list the legacy `step-asr` ID). Try it through LazyTyper's **OpenAI-compatible channel** with:

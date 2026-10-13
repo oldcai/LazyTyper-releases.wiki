@@ -16,7 +16,7 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/What-Does-Es
 
 录音已经结束后，`Esc` 在可选 AI 处理阶段可能用于跳过当前处理并输出已有文字；这和“录音中按 Esc 取消录音”是不同阶段。
 
-按 `Esc` 不能改变“已经结束一段无语音录音、正在等云端 ASR”的后续等待。那种空结果等待并报错仍是产品缺陷，不是已验证的 workaround。
+按 `Esc` 不能改变“已经结束一段无语音录音、正在等云端 ASR”的后续等待。这与录音中取消是两条不同路径；修复和各平台发布状态见[火山语音静音/空结果一直显示“转写中”](Volcengine-Empty-ASR-Result-Stuck-Transcribing-ZH)。
 
 ## 相关页面
 - [切换音频设备后录音记录消失](Recording-Disappears-After-Audio-Device-Change-ZH) — 音频设备变化不应把已经录下的会话静默删除。

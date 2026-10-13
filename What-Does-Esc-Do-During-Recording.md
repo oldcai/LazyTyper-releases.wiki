@@ -16,7 +16,7 @@ If the recording was a misfire and you do **not** want a transcript, press `Esc`
 
 `Esc` can behave differently after recording has already stopped—for example, during an optional AI-processing stage it may skip that stage and output the current text. That is a different phase from cancelling an active recording.
 
-Pressing `Esc` does not change what happens if you already finished a silent/empty recording and the app is waiting on cloud ASR. That later wait-and-error path is still a product defect, not a documented workaround.
+Pressing `Esc` does not change what happens if you already finished a silent/empty recording and the app is waiting on cloud ASR. That is a separate path from cancelling a live recording; see [Silent/empty Volcengine transcription stays in “Transcribing”](Volcengine-Empty-ASR-Result-Stuck-Transcribing) for the fix and platform release state.
 
 ## Related
 - [Recording disappears after an audio-device change](Recording-Disappears-After-Audio-Device-Change) — an audio-device transition should not silently destroy the recorded session.

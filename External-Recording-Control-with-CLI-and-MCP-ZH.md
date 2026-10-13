@@ -18,6 +18,12 @@ LazyTyper 支持三个不同方向的集成，不要把它们混在一起。
 
 来源：[LazyTyper-releases#227](https://github.com/oldcai/LazyTyper-releases/issues/227)
 
+### SiliconFlow 配置指南
+
+内置的 **配置指南** 链接曾经打开 404 页面。公开的 Windows `v1.9.2` 已改为正确的官方文档链接，反馈者也确认现在可以打开。查看当前请求格式时，请使用 [SiliconFlow 音频转写 API 文档](https://docs.siliconflow.cn/docs/api/audio-transcriptions-post)，并以服务商最新的 endpoint 和模型要求为准。
+
+来源：[LazyTyper-releases#230](https://github.com/oldcai/LazyTyper-releases/issues/230)
+
 ## StepFun / 阶跃星辰语音转写
 
 StepFun 文档中的同步音频转写接口为 `POST https://api.stepfun.com/v1/audio/transcriptions`，当前推荐模型是 `stepaudio-2.5-asr`（文档也列出旧模型名 `step-asr`）。可先在 LazyTyper 的 **OpenAI 兼容渠道**中尝试配置：
