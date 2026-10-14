@@ -13,27 +13,27 @@ Unable to locate worker binary: lazytyper-llama-worker
 
 `lazytyper-clear-worker` 和 `lazytyper-whisper-worker` 也可能同样找不到。这不是权限问题，也不是模型没下载完：解压后的目录里本来就没有这些 worker 文件。
 
-## 原因
+## 原因与受影响的 nightly
 
-公开 Linux tarball 声称支持本地模型，但实际发布的 tar.gz 没有打进 worker 可执行文件。核对 [`v1.9.2-nightly.5-linux`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-linux) 的 `LazyTyper-1.9.2-nightly.5-linux-x64.tar.gz` 后，包内有主程序、库、脚本、图标和提示音，但没有上述 worker。
+公开 Linux [`v1.9.2-nightly.5`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.5-linux) tarball 缺少本地模型 worker，但同一版本的 DEB 包含这些文件。后续 [`v1.9.2-nightly.6`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-linux) tarball 也缺少 `lazytyper-aed-worker`、`lazytyper-llama-worker`、`lazytyper-clear-worker`、`lazytyper-whisper-worker` 和 `lazytyper-mcp`。这些旧版附件仍受影响。
 
-**同一版 DEB** 则包含：
+## 当前稳定版核验
 
-- `/usr/bin/lazytyper-aed-worker`
-- `/usr/bin/lazytyper-llama-worker`
-- `/usr/bin/lazytyper-clear-worker`
-- `/usr/bin/lazytyper-whisper-worker`
+公开 Linux 稳定版 [`v1.9.2`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-linux) 于 2026-10-12 发布。我们独立下载并列出了发布附件 `LazyTyper-1.9.2-linux-x64.tar.gz`：共 43 个条目，包含全部五个必需 sidecar：
 
-## 临时办法 / 发布状态
+- `lazytyper-aed-worker`
+- `lazytyper-llama-worker`
+- `lazytyper-clear-worker`
+- `lazytyper-whisper-worker`
+- `lazytyper-mcp`
 
-目前最新的公开 Linux 版本是 [`v1.9.2-nightly.6-linux`](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-nightly.6-linux)。它的二进制 tar.gz **仍未修复**：检查 `LazyTyper-1.9.2-nightly.6-linux-x64.tar.gz` 后，仍找不到 `lazytyper-aed-worker`、`lazytyper-llama-worker`、`lazytyper-clear-worker`、`lazytyper-whisper-worker` 和 `lazytyper-mcp`。
+已核验附件 SHA-256：`72ce5371731457b4663efddccca1888c43c8f72e3bdffce850d1fce89c6ee20c`。
 
-Debian/Ubuntu 可改用同一版本的 [v1.9.2-nightly.6 DEB](https://github.com/oldcai/LazyTyper-releases/releases/download/v1.9.2-nightly.6-linux/LazyTyper_1.9.2-nightly.6_amd64.deb)。已检查该 DEB 的包内容，确认包含这五个 worker 可执行文件。
-
-因此当前 Linux 修复是**按发布包部分可用**：DEB 包含 worker，tar.gz 仍缺少；RPM / AppImage 是否修复这一问题尚未单独核实。不要只根据 release notes 推断 tar.gz 已修复。
+因此稳定版 `v1.9.2` tarball 在**包内容层面已修复**。这只确认 worker 文件已随包提供，不代表所有 Linux 发行版的运行时依赖都已满足。较早的来源反馈 [#225](https://github.com/oldcai/LazyTyper-releases/issues/225) 在该稳定版发布前就已关闭，因此该关闭不能算作用户在 `v1.9.2` 上的实测。仍使用受影响的 `.5` / `.6` nightly 的 Debian/Ubuntu 用户，可用对应版本的 DEB 作为临时办法。
 
 ## 相关页面
 
+- [Linux 发布包文件名区分大小写](Linux-Release-Asset-Filenames-ZH) — 文件名/通配符不匹配和包内缺少 worker 是两种不同问题。
 - 这和 [Windows 上 FireRedASR2-AED 找不到 libcrispasr.dll](FireRedASR2-AED-Missing-libcrispasr-DLL-ZH) 不是同一类问题：后者是 worker 已存在、缺 Windows 原生 DLL。
 - 相关 Linux 打包问题：[Linux 录音时内存持续暴涨并触发 OOM](Linux-Recording-Memory-Growth-and-OOM-ZH)
 
