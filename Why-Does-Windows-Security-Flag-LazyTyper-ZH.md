@@ -2,8 +2,7 @@
 
 English version: <https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper>
 
-有些 Windows 安全软件偶尔会把 LazyTyper 的安装包或可执行文件判成病毒。
-目前这些反馈更像是 **误报 / 信誉问题**，不是已经确认存在恶意代码。
+有些 Windows 安全软件偶尔会拦截 LazyTyper 安装包或可执行文件。部分反馈可能属于 **误报 / 信誉问题**，但不能默认每条警报都是误报；应先核对具体检测名和受影响项目。下面有一条 Windows Defender 高危防护篡改检测，其原因和解决状态尚未确认。
 
 ## 先怎么处理
 
@@ -13,7 +12,15 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Win
    - 你手动下载的安装包
    - 软件内更新器下载下来的文件
    - 还是安装后的 `LazyTyper.exe`
-4. 如果确认来源是官方发布，可以先临时恢复 / 加白名单。
+4. 不要仅因文件来自官方 release，就恢复已隔离项目或添加排除项。对于高危或涉及防护篡改的检测，应保持 Defender 开启，并向安全厂商确认。
+
+## 重要：Windows 11 上报告的 Defender 高危防护篡改检测
+
+[公开 issue #137](https://github.com/oldcai/LazyTyper-releases/issues/137) 中的 Windows Security 保护历史截图显示：检测名 `VirTool:Win32/DefenderTamperingRestore`，严重级别为 **严重**，状态为 **已隔离**，时间为 2026-04-11；受影响项目显示为注册表值 `HKLM\Software\Policies\Microsoft\Windows Defender\Real-time Protection\DisableOAVProtection`。报告涉及 `v1.8.8-nightly.4`；另一张截图显示启动时提示缺少 `sherpa-onnx-c-api.dll`。
+
+报告者后来关闭了 issue，但公开线程没有记录已确认的原因、误报结论或修复方案。这是值得调查的安全信号；截图本身既不能证明 LazyTyper 修改了该注册表值，也不能证明这是误报。不要根据本 FAQ 恢复已隔离项目或关闭防护；请保留 Defender 历史记录并向安全厂商确认。该历史报告不能代表当前 release 的状态。
+
+相关报告：[CrowdStrike #23](https://github.com/oldcai/LazyTyper-releases/issues/23) · [火绒 #3](https://github.com/oldcai/LazyTyper-releases/issues/3)。
 
 ## 为什么会这样
 

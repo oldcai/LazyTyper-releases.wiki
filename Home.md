@@ -22,7 +22,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [macOS menu-bar icon does not match light/dark backgrounds](https://github.com/oldcai/LazyTyper-releases/wiki/macOS-Menu-Bar-Icon-Light-Dark-Appearance)
 - [Text behaves strangely in WeChat / Why newer versions use clipboard mode](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues)
 - [Remote desktop recognizes speech but does not insert text](https://github.com/oldcai/LazyTyper-releases/wiki/Remote-Desktop-Recognition-Succeeds-But-Text-Is-Not-Inserted)
-- [Why does Windows security / antivirus flag LazyTyper?](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper)
+- [Why does Windows security / antivirus flag LazyTyper?](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper) — includes a high-severity Defender tampering alert report
 - [Windows duplicate tray icons after sleep/wake](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Duplicate-Tray-Icons-After-Sleep)
 - [Windows startup error 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142)
 - [FireRedASR2-AED cannot start: libcrispasr.dll is missing on Windows](https://github.com/oldcai/LazyTyper-releases/wiki/FireRedASR2-AED-Missing-libcrispasr-DLL)
@@ -68,7 +68,7 @@ Troubleshooting guides and FAQ for [LazyTyper](https://github.com/oldcai/LazyTyp
 - [macOS 菜单栏图标随深浅背景自适应](https://github.com/oldcai/LazyTyper-releases/wiki/macOS-Menu-Bar-Icon-Light-Dark-Appearance-ZH)
 - [微信输入框里文字异常 / 为什么新版本改用剪贴板模式](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues-ZH)
 - [远程桌面下能识别，但文字无法上屏](https://github.com/oldcai/LazyTyper-releases/wiki/Remote-Desktop-Recognition-Succeeds-But-Text-Is-Not-Inserted-ZH)
-- [为什么 Windows 安全软件会把 LazyTyper 当成病毒？](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper-ZH)
+- [为什么 Windows 安全软件会把 LazyTyper 当成病毒？](https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Windows-Security-Flag-LazyTyper-ZH) — 含 Defender 高危防护篡改检测报告
 - [Windows 睡眠唤醒后出现重复任务栏图标](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Duplicate-Tray-Icons-After-Sleep-ZH)
 - [Windows 启动报错 0xc0000142 / MSVCP140.dll](https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Startup-Error-0xc0000142-ZH)
 - [Windows 上 FireRedASR2-AED 找不到 libcrispasr.dll](https://github.com/oldcai/LazyTyper-releases/wiki/FireRedASR2-AED-Missing-libcrispasr-DLL-ZH)
