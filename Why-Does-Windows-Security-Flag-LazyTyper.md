@@ -20,7 +20,13 @@ In [public issue #137](https://github.com/oldcai/LazyTyper-releases/issues/137),
 
 The reporter later closed the issue, but the public thread does not document a confirmed cause, false-positive determination, or fix. The screenshot is a useful security signal; it does **not** prove that LazyTyper changed the registry value, nor that the alert was a false positive. Do not restore the quarantined item or disable protection based on this FAQ. Preserve Defender history and seek vendor confirmation. This historical report does not establish the status of current releases.
 
-Related reports: [CrowdStrike #23](https://github.com/oldcai/LazyTyper-releases/issues/23) · [Huorong #3](https://github.com/oldcai/LazyTyper-releases/issues/3).
+## CrowdStrike Falcon EDR report (unresolved)
+
+In [public issue #23](https://github.com/oldcai/LazyTyper-releases/issues/23), a CrowdStrike screenshot shows the installed `LazyTyper.exe` under `\Device\HarddiskVolume3\Program Files\LazyTyper\LazyTyper.exe` being blocked. The screenshot displays executable SHA-256 `3f239baee509463196f65eadde55879e4c1a9cfbbe3ba91cdf70d18df816a7e2`.
+
+The report lists `Parent Process Mismatch` / possible parent PID spoofing, `Directory Traversal`, `Timestomping`, and `Remote Injection Target` / process injection. The exact LazyTyper version and release provenance are not stated. These detections are a security-product signal, but they do not by themselves establish either malicious behavior or a false positive. Keep security protection enabled and do not restore or exclude a blocked file based only on this FAQ.
+
+Related reports: [Huorong #3](https://github.com/oldcai/LazyTyper-releases/issues/3).
 
 ## Why this can happen
 

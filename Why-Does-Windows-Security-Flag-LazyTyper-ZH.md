@@ -20,7 +20,13 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/Why-Does-Win
 
 报告者后来关闭了 issue，但公开线程没有记录已确认的原因、误报结论或修复方案。这是值得调查的安全信号；截图本身既不能证明 LazyTyper 修改了该注册表值，也不能证明这是误报。不要根据本 FAQ 恢复已隔离项目或关闭防护；请保留 Defender 历史记录并向安全厂商确认。该历史报告不能代表当前 release 的状态。
 
-相关报告：[CrowdStrike #23](https://github.com/oldcai/LazyTyper-releases/issues/23) · [火绒 #3](https://github.com/oldcai/LazyTyper-releases/issues/3)。
+## CrowdStrike Falcon EDR 报告（尚未解决）
+
+在[公开 issue #23](https://github.com/oldcai/LazyTyper-releases/issues/23)中，CrowdStrike 截图显示安装后的 `LazyTyper.exe`（路径为 `\Device\HarddiskVolume3\Program Files\LazyTyper\LazyTyper.exe`）被拦截。截图显示该可执行文件的 SHA-256 为 `3f239baee509463196f65eadde55879e4c1a9cfbbe3ba91cdf70d18df816a7e2`。
+
+报告列出的检测包括 `Parent Process Mismatch` / 可能的父进程 PID 欺骗、`Directory Traversal`、`Timestomping`，以及 `Remote Injection Target` / 进程注入。反馈未提供 LazyTyper 的准确版本和发布来源。这些检测属于安全产品信号，但单凭标签既不能证明存在恶意行为，也不能证明是误报。请保持安全防护开启，不要仅凭本 FAQ 恢复或排除被拦截的文件。
+
+相关反馈：[火绒 #3](https://github.com/oldcai/LazyTyper-releases/issues/3)。
 
 ## 为什么会这样
 
