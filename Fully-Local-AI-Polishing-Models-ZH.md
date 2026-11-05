@@ -41,6 +41,8 @@ Gemma 4 E2B / E4B 可以读截图。在模型设置里打开视觉后，LazyType
 
 模型列表下面的 **添加自定义模型 ID** 输入框来自云端提供商的界面布局，在完全本地润色里不会下载或运行任何东西：添加的条目无法下载，测试时会报 `Unknown fully-local polishing model`。用垃圾桶按钮把它从列表里删掉即可。
 
+同样，单把任意 `.gguf` 文件放进本地模型目录，或在 `custom_models` 加一项，也不会把模型接入完全本地润色的 worker pool；Windows 11、`v1.9.3-nightly.0` 的报告 [#242](https://github.com/oldcai/LazyTyper-releases/issues/242) 记录了这一限制。公开的 `v1.9.3-nightly.1` 发布说明没有宣布直接导入 GGUF；后续版本明确加入该功能前，请使用下面的本地推理服务器方案。
+
 想用不在列表里的模型，可以先在本地推理服务里跑起来，再在 **思考模型** 里接入：
 
 - **Ollama**：用内置的 **Ollama (Local)** 提供商（`http://localhost:11434`），添加模型名，比如 `qwen3:8b`。

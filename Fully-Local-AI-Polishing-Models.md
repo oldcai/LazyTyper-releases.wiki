@@ -41,6 +41,8 @@ Gemma 4 E2B and E4B can read screenshots. To use this, turn on vision in the mod
 
 The **Add custom model id** box under the model list comes from the cloud-provider layout. For Fully local polishing it doesn't download or run anything. A model added there can't be downloaded, and testing it fails with `Unknown fully-local polishing model`. Delete it from the list with the trash button.
 
+The same limitation applies to arbitrary `.gguf` files placed in the local model directory: in a Windows 11 `v1.9.3-nightly.0` report, neither a local file nor a `custom_models` entry registered a worker pool ([source report #242](https://github.com/oldcai/LazyTyper-releases/issues/242)). The public `v1.9.3-nightly.1` release notes do not announce direct GGUF import. Unless a later release explicitly adds it, use one of the local-server workarounds below.
+
 If you want to run a model that isn't on this list, run it in a local server and connect LazyTyper to it in **Thinking Model**:
 
 - **Ollama**: use the built-in **Ollama (Local)** provider (`http://localhost:11434`), then add the model name, for example `qwen3:8b`.
