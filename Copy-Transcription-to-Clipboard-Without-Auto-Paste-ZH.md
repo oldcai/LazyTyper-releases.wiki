@@ -22,7 +22,7 @@ English version: [Keep transcription in the clipboard without automatically inse
 
 ## 平台与发布状态
 
-原始反馈使用 `v1.9.0-nightly.2`，没有说明操作系统。本文核查的最新公开稳定版为 [macOS v1.9.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2)、[Windows v1.9.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-windows) 和 [Linux v1.9.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-linux)；最新公开抢鲜版为 [macOS v1.9.3-nightly.1](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.3-nightly.1)、[Windows v1.9.3-nightly.1](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.3-nightly.1-windows) 和 [Linux v1.9.3-nightly.1](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.3-nightly.1-linux)。这些版本的发布说明都没有确认新增独立的“仅复制”设置；目前没有核实到任何平台已发布专门修复。
+原始反馈使用 `v1.9.0-nightly.2`，没有说明操作系统。本文核查的最新公开稳定版为 [macOS v1.9.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2)、[Windows v1.9.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-windows) 和 [Linux v1.9.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.2-linux)；最新公开抢鲜版为 [macOS v1.9.3-nightly.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.3-nightly.2)、[Windows v1.9.3-nightly.1](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.3-nightly.1-windows) 和 [Linux x64 v1.9.3-nightly.2](https://github.com/oldcai/LazyTyper-releases/releases/tag/v1.9.3-nightly.2-linux)。这些版本的发布说明都没有确认新增独立的“仅复制”设置；目前没有核实到任何平台已发布专门修复。
 
 ## 相关页面
 
