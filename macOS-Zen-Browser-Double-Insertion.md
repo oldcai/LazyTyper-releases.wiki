@@ -13,5 +13,6 @@ If duplicate insertion remains, include the LazyTyper, macOS, Zen/Firefox versio
 ## Related
 
 - [macOS clipboard insertion with non-Latin layouts](https://github.com/oldcai/LazyTyper-releases/wiki/macOS-Non-Latin-Keyboard-Layout-Paste-Issue)
+- [macOS cmux double insertion with “Lock message window” enabled](https://github.com/oldcai/LazyTyper-releases/wiki/macOS-cmux-Double-Insertion) is a separate app-specific report; do not assume this Zen Browser fix covers it.
 - [WeChat input issues](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues)
 - Source: [LazyTyper-releases#185](https://github.com/oldcai/LazyTyper-releases/issues/185)

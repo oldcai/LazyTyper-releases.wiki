@@ -13,5 +13,6 @@ English: [macOS Zen Browser inserts dictation text twice](https://github.com/old
 ## 相关页面
 
 - [macOS 非中英文键盘布局下剪贴板输入异常](https://github.com/oldcai/LazyTyper-releases/wiki/macOS-Non-Latin-Keyboard-Layout-Paste-Issue-ZH)
+- [macOS cmux 开启“锁定消息窗口”后文字重复插入](https://github.com/oldcai/LazyTyper-releases/wiki/macOS-cmux-Double-Insertion-ZH) 是另一个独立的应用兼容案例，不能据此推断 Zen Browser 的修复也覆盖 cmux。
 - [微信输入框异常](https://github.com/oldcai/LazyTyper-releases/wiki/WeChat-Input-Issues-ZH)
 - 来源：[LazyTyper-releases#185](https://github.com/oldcai/LazyTyper-releases/issues/185)
