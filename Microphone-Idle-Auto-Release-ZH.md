@@ -16,6 +16,8 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/Microphone-I
 
 排查此类反馈时，先只问一个最小区分问题：**用户看到的只是操作系统麦克风占用提示，还是 LazyTyper 也显示正在录音/出现波形，或者产生了新的音频/历史记录？**
 
+如果 **保持麦克风活跃** 已经关闭，但一打开快捷键页，系统麦克风指示仍会亮起，那就不是这个设置。设备列表会直接拉起主采集流，而且不检查这个开关；这条流要到下一次听写结束或取消才释放。这时没有录音波形，也没有新的历史记录。见 [LazyTyper-releases issue #250](https://github.com/oldcai/LazyTyper-releases/issues/250)。公开的 macOS `v1.9.4` 说明没有列出这项修复。
+
 ## 推荐设置
 
 1. 打开 **设置 → 数据与隐私 → 性能优化**。

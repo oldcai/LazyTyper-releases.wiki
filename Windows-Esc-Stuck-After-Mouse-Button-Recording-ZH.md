@@ -22,6 +22,7 @@ English version: <https://github.com/oldcai/LazyTyper-releases/wiki/Windows-Esc-
 ## 相关页面
 
 - [录音过程中按 Esc 会发生什么？](What-Does-Esc-Do-During-Recording-ZH) — 录音进行中 `Esc` 的预期行为。
+- [鼠标中键变成短按唤醒](Disable-Middle-Mouse-Short-Press-Wake-ZH) — 怎么关掉被藏起来的中键快捷键。这不是 Esc 被卡住。
 
 ## 来源
 

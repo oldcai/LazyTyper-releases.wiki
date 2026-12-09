@@ -21,7 +21,8 @@ If it returns, include:
 
 ## Related
 
-- [What does Esc do during recording?](What-Does-Esc-Do-During-Recording) — intended Esc behavior during an active recording.
+- [What does Esc do during recording?](What-Does-Esc-Do-During-Recording) — expected Esc behavior while a recording is in progress.
+- [Middle-click starts recording](Disable-Middle-Mouse-Short-Press-Wake) — how to clear the hidden MouseMiddle shortcut. That is not an Esc-stuck bug.
 
 ## Source
 

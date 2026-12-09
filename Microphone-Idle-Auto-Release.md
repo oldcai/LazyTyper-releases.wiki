@@ -16,6 +16,8 @@ This is different from a logical LazyTyper recording. An idle warm stream should
 
 When triaging a report, first ask one minimal discriminator: **does the user see only the OS microphone-use indicator, or does LazyTyper also show an active recording/waveform or create audio/history?**
 
+If **Keep microphone active** is already off and the OS indicator still turns on when the Shortcuts page opens, that is not this setting. The device list warms the primary input stream without checking the setting, and that stream is released only when the next dictation ends or is cancelled. There is no recording waveform and no new history. See [LazyTyper-releases issue #250](https://github.com/oldcai/LazyTyper-releases/issues/250). Public macOS `v1.9.4` notes do not list a fix.
+
 ## Recommended setup
 
 1. Open **Settings → Data & Privacy → Performance**.
