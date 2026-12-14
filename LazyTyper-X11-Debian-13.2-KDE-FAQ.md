@@ -31,6 +31,8 @@ export WEBKIT_DISABLE_COMPOSITING_MODE=1
 
 You can add this to your shell profile (`~/.bashrc` / `~/.zshrc`) or create a wrapper script to make it permanent.
 
+This GBM workaround is only for that Debian / KDE / NVIDIA setup. A macOS Apple Silicon white screen with WebKit navigation timeouts is a different report; the reporter confirmed that symptom was gone on public macOS v1.9.4. See [macOS window stays white after launch](https://github.com/oldcai/LazyTyper-releases/wiki/macOS-White-Screen-After-Launch).
+
 ---
 
 ## Issue 2: Audio Engine Crash During Recording
